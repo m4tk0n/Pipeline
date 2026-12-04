@@ -6,7 +6,7 @@
     "total_pages": 16,
     "valid_from": "2026-12-02T07:00:00.000Z",
     "valid_to": "2026-12-08T22:59:59.000Z",
-    "scraped_at": "2026-12-03T14:04:59.071846+00:00",
+    "scraped_at": "2026-12-04T09:22:47.082014+00:00",
     "error": null
   },
   "products": [
@@ -354,6 +354,13 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007944"
     },
     {
+      "title": "GLADE ONE NÁPLŇ OSV. VZD. TWINK. APP. CINN. 10 ml",
+      "description": "Glade One refill",
+      "price": "79.9",
+      "page": 16,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007992"
+    },
+    {
       "title": "GLADE SVÍČKA FESTIVE MULLED WINE 2 x 112 g",
       "description": "Glade",
       "price": "189.9",
@@ -366,13 +373,6 @@
       "price": "99.9",
       "page": 16,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007996"
-    },
-    {
-      "title": "GLADE ONE NÁPLŇ OSV. VZD. TWINK. APP. CINN. 10 ml",
-      "description": "Glade One refill",
-      "price": "79.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007992"
     },
     {
       "title": "GLADE ELEK. OSV. VZDUCHU A NÁPLŇ TA & C 20 ml",
@@ -755,7 +755,7 @@
     {
       "title": "MAGNESIA JEMNE P ERLIVA 1.5l",
       "description": "Magnesia",
-      "price": "14.9",
+      "price": "0",
       "page": 9,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001016373513"
     },
@@ -1056,7 +1056,7 @@
     {
       "title": "SUNOL/GOLD PLUS 1l",
       "description": "Sunol Slunečnicový olej",
-      "price": "34.9",
+      "price": "0",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019141393"
     },
@@ -1117,18 +1117,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596880"
     },
     {
-      "title": "BUDVAR 33 svetlý ležák 0,5 l",
-      "description": "Budvar 33",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288620"
-    },
-    {
       "title": "BUDWEISER BUDVAR ORIGINAL 0,5l plech",
       "description": "Budweiser Budvar",
       "price": "19.9",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005109000"
+    },
+    {
+      "title": "BUDVAR 33 svetlý ležák 0,5 l",
+      "description": "Budvar 33",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288620"
     },
     {
       "title": "TS TRAMÍN ČERVENÝ 0,75 l",
@@ -1427,7 +1427,7 @@
     {
       "title": "PEPSI 2.25l",
       "description": "Pepsi",
-      "price": "0",
+      "price": "29.9",
       "page": 1,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130296010"
     },
@@ -1441,7 +1441,7 @@
     {
       "title": "TESCO ČERSTVÁ VEJCE Z PODESTÝ. M 30 ks",
       "description": "Tesco Vejce",
-      "price": "69.9",
+      "price": "0",
       "page": 1,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009145"
     },
@@ -1455,14 +1455,14 @@
     {
       "title": "HELLMANN'S TATARSKÁ OMÁČKA 500 ml",
       "description": "Hellmanns 500 ml",
-      "price": "0",
+      "price": "54.9",
       "page": 1,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105004788"
     },
     {
       "title": "HELLMANN'S ORIGINÁL MAJONÉZA 500 ml",
       "description": "Hellmanns 500 ml",
-      "price": "0",
+      "price": "54.9",
       "page": 1,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105004789"
     },
@@ -1630,7 +1630,7 @@
     {
       "title": "NESCAFE CLASSIC 200g",
       "description": "NESCAFÉ CLASSIC+CREMA INST 200G",
-      "price": "0",
+      "price": "139.9",
       "page": 8,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000117161"
     },
@@ -1817,18 +1817,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105424747"
     },
     {
-      "title": "HELLO KAPSIČKA S JABLKY A MALINAMI 100 g",
-      "description": "Hello pouch 100g",
-      "price": "9.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291821"
-    },
-    {
       "title": "HELLO KAPSIČKA S JABLKY A JAHODAMI 100 g",
       "description": "Hello pouch 100g",
       "price": "9.9",
       "page": 2,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130397098"
+    },
+    {
+      "title": "HELLO KAPSIČKA S JABLKY A MALINAMI 100 g",
+      "description": "Hello pouch 100g",
+      "price": "9.9",
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291821"
     },
     {
       "title": "SELSKA SUNKA N. JAKOSTI 100g",
@@ -1847,7 +1847,7 @@
     {
       "title": "PŘEDMĚŘICKÁ MOUKA HLADKÁ 1kg",
       "description": "Předměřická Mouka",
-      "price": "12.9",
+      "price": "0",
       "page": 2,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019423307"
     },
@@ -1868,7 +1868,7 @@
     {
       "title": "RADEGAST SV.LEZ. RYZE HORKÝ0,5LPL",
       "description": "Radegast Ryze Hořký",
-      "price": "21.9",
+      "price": "0",
       "page": 2,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000112302"
     },
@@ -1896,7 +1896,7 @@
     {
       "title": "NESCAFE CREMA DELICATE 5 INTENZI. 180 g",
       "description": "NESCAFÉ CLASSIC+CREMA INST 200G",
-      "price": "0",
+      "price": "139.9",
       "page": 2,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124001048"
     },
