@@ -2,426 +2,818 @@
   "meta": {
     "store": "Tesco Supermarket Rajhrad",
     "flyer_title": "Tesco Supermarket Rajhrad - Aktuální leták",
-    "flyer_url": "https://www.itesco.cz/akcni-nabidky/letaky-a-katalogy/supermarkety/tesco-supermarket-rajhrad/tesco-letak-2026-12-09/1",
+    "flyer_url": "https://www.itesco.cz/akcni-nabidky/letaky-a-katalogy/supermarkety/tesco-supermarket-rajhrad/tesco-letak-2026-12-16/1",
     "total_pages": 16,
-    "valid_from": "2026-12-09T07:00:00.000Z",
-    "valid_to": "2026-12-15T22:59:59.000Z",
-    "scraped_at": "2026-12-15T17:29:54.660424+00:00",
+    "valid_from": "2026-12-16T07:00:00.000Z",
+    "valid_to": "2026-12-24T22:59:59.000Z",
+    "scraped_at": "2026-12-16T08:14:36.463502+00:00",
     "error": null
   },
   "products": [
     {
-      "title": "JACOBS VELVET CREMA PR.ZRNKOVÁ KÁVA 8 I. 1000 g",
-      "description": "JACOBS VELVET ZRNO 1KG",
-      "price": "299.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105013089"
+      "title": "HELLMANN´S MAJONÉZA 405 ml",
+      "description": "Hellmann's Majonéza Originál",
+      "price": "49.9",
+      "page": 6,
+      "product_url": null
     },
     {
-      "title": "JACOBS VELVET G. CREMA ZRNKOVÁ KÁVA 6 I. 1000 g",
-      "description": "JACOBS VELVET ZRNO 1KG",
-      "price": "299.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105013093"
+      "title": "TS BRAMBORY VARNÝ TYP A 2kg",
+      "description": "Tesco Brambory pozdní",
+      "price": "29.9",
+      "page": 6,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012836746"
     },
     {
-      "title": "HAMI RAGU ZEL. KURE SPE.250g",
-      "description": "Hami zeleninový príkrm 250g",
-      "price": "34.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013890266"
-    },
-    {
-      "title": "HAMI ROLADA ZEL. TELECI 250g",
-      "description": "Hami zeleninový príkrm 250g",
-      "price": "34.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015779187"
-    },
-    {
-      "title": "LAY'S BR LUPÍNKY PŘÍCH SMETANOVÝ SÝR A BYL. 130 g",
-      "description": "Lay's Smažené bramborové lupínky",
-      "price": "36.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105005236"
-    },
-    {
-      "title": "HELLO KAPSIČKA S JABL. A MALINAMI XXL 200 g",
-      "description": "Hello XXL",
+      "title": "CIBULE VOLNÁ kg",
+      "description": "Cibule",
       "price": "11.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291810"
+      "page": 6,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012691574"
     },
     {
-      "title": "HELLO KAPSIČKA S JABL. A JAHODAMI XXL 200 g",
-      "description": "Hello XXL",
-      "price": "11.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291807"
+      "title": "ZLATA KUKURICE 340g/285g",
+      "description": "Bonduelle Gold Zlatá kukuřice",
+      "price": "34.9",
+      "page": 6,
+      "product_url": null
     },
     {
-      "title": "PROPESKO KOUSKY PRO PSY TELECÍ KUŘE 1240 g",
-      "description": "Propesko Konzervy pro psy 1240g",
+      "title": "BONDUELLE HRÁŠEK VE SLANÉM NÁLEVU 400 g/265 g",
+      "description": "Bonduelle Hrášek v mírně slaném nálevu",
+      "price": "34.9",
+      "page": 6,
+      "product_url": null
+    },
+    {
+      "title": "HAMÉ ZELENINOVÁ SMĚS VE SLADKOK. NÁL. 530 g/280 g",
+      "description": "Hamé Zeleninová směs",
+      "price": "39.9",
+      "page": 6,
+      "product_url": null
+    },
+    {
+      "title": "MRKEV kg",
+      "description": "Mrkev",
+      "price": "12.9",
+      "page": 6,
+      "product_url": null
+    },
+    {
+      "title": "CELER kg",
+      "description": "Celer",
+      "price": "19.9",
+      "page": 6,
+      "product_url": null
+    },
+    {
+      "title": "TS CERSTVÁ VEJCE NOSNIC V HALÁCH M 10 ks",
+      "description": "Tesco Čerstvá vejce",
+      "price": "0",
+      "page": 6,
+      "product_url": null
+    },
+    {
+      "title": "ORION FIGÚRKOVÁ DUTÉ FIGURKY Z MLÉČ. ČOK. 348 g",
+      "description": "Orion Kolekce",
+      "price": "259.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105030673"
+    },
+    {
+      "title": "ORION KOLEKCE OBLÍBENÝCH CHUTÍ 321 g",
+      "description": "Orion Figurky",
+      "price": "199.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124000957"
+    },
+    {
+      "title": "MAOAM THE GRINCH KAR. OVO. PŘÍCH. ŠUM. PRÁŠ. 140 g",
+      "description": "Maom Grinch",
+      "price": "42.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007994"
+    },
+    {
+      "title": "OREO SUŠENKY S PERNÍČKOVOU PŘÍCHUTÍ 154 g",
+      "description": "Oreo sušenky s perníčkovou příchutí",
+      "price": "39.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268152"
+    },
+    {
+      "title": "MILKA VÁNOČNÍ TALÍŘ 198 g",
+      "description": "Milka Vánoční talíř",
+      "price": "199.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105026009"
+    },
+    {
+      "title": "MILKA VÁNOČNÍ BONBONY KOLEKCE ČOKOLÁD 255 g",
+      "description": "Milka Vánoční salonky",
+      "price": "169.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268202"
+    },
+    {
+      "title": "FERRERO COLLECT. 269g",
+      "description": "Ferrero Collection",
+      "price": "319.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020166456"
+    },
+    {
+      "title": "RAFFAELLO HVĚZDIČKA 40g",
+      "description": "Raffaello Hvězdička",
+      "price": "69.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020166442"
+    },
+    {
+      "title": "CELEBRATIONS LÁHEV DEZERTNÍ SMĚS 269 g",
+      "description": "Celebrations Láhev",
+      "price": "199.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124001211"
+    },
+    {
+      "title": "TESCO VÁNOČNÍ DEKORACE MLÉČNÁ ČOKOLÁDA 63 g",
+      "description": "Tesco Vánoční dekorace",
+      "price": "49.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100902506"
+    },
+    {
+      "title": "SEDITA VÁNOČNÍ STROMEČEK ČOKOL. KOULEMI 315 g",
+      "description": "Sedita Vánoční stromeček Mila, Horalky, Kávenky",
+      "price": "169.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105007676"
+    },
+    {
+      "title": "ORION SALONKY MARGOT S PŘÍCHU. PERNÍČKU 340 g",
+      "description": "Orion Salonky",
+      "price": "149.9",
+      "page": 12,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124000863"
+    },
+    {
+      "title": "LEGO 60500 DODÁVKA LEGO?",
+      "description": "LEGO® City 60500 Dodávka LEGO®",
+      "price": "469",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100999822"
+    },
+    {
+      "title": "Zviratka z farmy sada figurek",
+      "description": "Zvířátka z farmy",
+      "price": "119",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100877269"
+    },
+    {
+      "title": "MINECRAFT KARETNÍ HRA",
+      "description": "Všechny hračky",
+      "price": "189",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100964677"
+    },
+    {
+      "title": "KONÍK HRACÍ SADA",
+      "description": "Všechny hračky",
+      "price": "139",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100964674"
+    },
+    {
+      "title": "BALICÍ PAPÍR HOLOGRAFICKÝ 0,7 x 1,5 m",
+      "description": "Všechny vánoční balicí papíry, dárkové tašky a stuhy",
       "price": "44.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020353735"
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020380435"
     },
     {
-      "title": "WHISKAS JUNIOR KAPSIČKA KLASIC. POKRMY 4 x 85 g",
-      "description": "Whiskas Kapsičky pro kočky",
-      "price": "59.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105002067"
+      "title": "5 Surprise Zviratko plysove",
+      "description": "Plushy Pets! Plyšové zvířátko",
+      "price": "74.9",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100681733"
     },
     {
-      "title": "FA SG MEN DOUBLE SPORT 400ml ...",
-      "description": "Fa Sprchový gel",
-      "price": "59.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172991"
+      "title": "X-Shot Skins Flux Pistole det.",
+      "description": "Všechny hračky",
+      "price": "99",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100686129"
     },
     {
-      "title": "JAR GRANATOVE JABLKO 1.35L",
-      "description": "Jar HDW 1,35",
+      "title": "DICKIE ZACHRANARSKE CENTRUM",
+      "description": "Záchranářská stanice",
+      "price": "359",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100596054"
+    },
+    {
+      "title": "JMS Kawaii Nehtove studio",
+      "description": "Všechny hračky",
+      "price": "179",
+      "page": 7,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100876207"
+    },
+    {
+      "title": "HRA UNO FLIP",
+      "description": "UNO Flip!",
+      "price": "",
+      "page": 7,
+      "product_url": null
+    },
+    {
+      "title": "NEKTON SARDELOVÁ OČKA S KAPARY S. OLEJ 90 g/51 g",
+      "description": "Nekton Sardelová očka s kapary",
+      "price": "69.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105006669"
+    },
+    {
+      "title": "TESCO FINEST SMĚS VYPE. DATLÍ V ČOKOLÁDĚ 100 g",
+      "description": "Tesco Finest datle v čokoládě s posypem",
       "price": "99.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020208165"
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101052464"
     },
     {
-      "title": "JAR LEMON 1350",
-      "description": "Jar HDW 1,35",
-      "price": "99.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020208164"
-    },
-    {
-      "title": "OS AP SPRAY WHITE WATER 150 ml..",
-      "description": "Old Spice Deodorant",
+      "title": "PEJSKAR UHERÁČEK BEZ LEPKU 260 g",
+      "description": "Pejskar uheráček bez lepku",
       "price": "79.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100080908"
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105006982"
     },
     {
-      "title": "PERSIL PŘÍP. PRO PR.PRÁ. DEEP CL. 40 PRANÍ 2,2 kg",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
+      "title": "BURGUNDA",
+      "description": "Sváteční burgunda",
+      "price": "23.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020282277"
     },
     {
-      "title": "PERSIL EXP.SENS. PŘÍPR. ALOE VERA TOU.40 PR. 1,8 L",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
+      "title": "ČAJOVÉ PEČIVO 220g",
+      "description": "Čajové pečivo",
+      "price": "79.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020279637"
     },
     {
-      "title": "PERSIL EX.FRESH. PŘÍ.PRANÍ PRÁDLA LAVENDER 1,8 L",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
+      "title": "DONUT S MALIN. A KRÉMOVOU NÁPLNÍ 65 g",
+      "description": "Donut s malinovou a krémovou náplní",
+      "price": "0",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020381495"
     },
     {
-      "title": "PERSIL PŘÍP. PRO PR. PRÁDLA COLOR 40 PRANÍ 2,2 kg",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
+      "title": "TESCO PRA. JÁDRA MANDLÍ V HOŘKÉ ČOKO. KUR. 110 g",
+      "description": "Tesco Vánoční mandle v hořké čokoládě s kurkumou",
+      "price": "49.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101052484"
     },
     {
-      "title": "PERSIL EXP.SENS. PŘÍPR. ALOE VERA TOUCH 1,98 kg",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
+      "title": "NUTIVA LYOFRUIT MRA. SUŠ. MANGO, LIČI A KIWI 80 g",
+      "description": "Nutiva Směs mrazem sušeného ovoce",
+      "price": "169.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101061564"
     },
     {
-      "title": "PERSIL GEL COLOR 44 PRACÍCH DÁVEK / 1,98 L",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
-    },
-    {
-      "title": "PERSIL GEL REGULAR 44 PRAC. DÁVEK / 1,98 L",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172927"
-    },
-    {
-      "title": "PERSIL 4IN1 UNI. KAPS. DEEP CLEAN 462 g 28 ks",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274919"
-    },
-    {
-      "title": "PERSIL COLOR KAPSLE NA PRANÍ 462 g 28 ks",
-      "description": "Persil L",
-      "price": "249.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274920"
-    },
-    {
-      "title": "MILKA MMMAX PERNÍKOVÁ PŘÍCHUŤ 300 g",
-      "description": "Milka MMMAX s perníkovou příchutí",
-      "price": "89.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105006267"
-    },
-    {
-      "title": "HEINEKEN SV.L.0,5 l,PL",
-      "description": "Heineken",
-      "price": "21.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020165961"
-    },
-    {
-      "title": "SPAK GOURMET KE. JEMNY 900g",
-      "description": "Spak Kečup",
+      "title": "MILSY BÁNOVECKÝ VÁNOČNÍ SÝR UZENÝ 190 g",
+      "description": "Milsy Bánovecký vánoční sýr",
       "price": "54.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000095063"
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008905"
+    },
+    {
+      "title": "MADETA MĚKKÝ SÝR ROMADUR KLÁŠTER. 60% 125 g",
+      "description": "Madeta romadur klášterní",
+      "price": "42.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020323902"
+    },
+    {
+      "title": "PRÉSIDENT SNACK A LA FRANCAISE BLANC 180 g",
+      "description": "Président Snack a La' Francaise",
+      "price": "64.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018513115"
+    },
+    {
+      "title": "PANETTONE 750 g",
+      "description": "Panettone -15%",
+      "price": "199.9",
+      "page": 11,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020306373"
+    },
+    {
+      "title": "SVAŘÁK Z MUTĚNIC BAG IN BOX 3 L",
+      "description": "Svařák z Mutěnic Dárkové balení",
+      "price": "149.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009509"
+    },
+    {
+      "title": "PRINGLES ORIGINAL 165 g",
+      "description": "Pringles",
+      "price": "64.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018968007"
+    },
+    {
+      "title": "BRANIK SV.VYCEP. 2l,PET",
+      "description": "Braník",
+      "price": "44.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019165245"
+    },
+    {
+      "title": "MONSTER ULTRA 0,5l",
+      "description": "Monster",
+      "price": "32.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020000103"
     },
     {
       "title": "MAGNESIA JEMNE P ERLIVA 1.5l",
       "description": "Magnesia",
       "price": "0",
-      "page": 9,
+      "page": 8,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001016373513"
     },
     {
-      "title": "LENOR AVIVÁŽ SP.AWAKENING 118 PRA. 2 x 1,239 L",
-      "description": "Lenor Aviváž Mega Pack",
-      "price": "149.9",
-      "page": 9,
+      "title": "ZLATE ESICKA 220g",
+      "description": "Opavia Zlaté oplatky a sušenky",
+      "price": "34.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014646350"
+    },
+    {
+      "title": "SLIVOVICE 3YR 45 %, 0,5 l",
+      "description": "R. Jelínek Slivovice 3letá",
+      "price": "299.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120812723"
+    },
+    {
+      "title": "HARIBO GOLDBAREN 100g",
+      "description": "Haribo Bonbony",
+      "price": "19.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000000012"
+    },
+    {
+      "title": "MILKA TOFFEE WHO LENUT 300g",
+      "description": "Milka Čokoláda*",
+      "price": "79.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018585464"
+    },
+    {
+      "title": "HEINZ RAJČATOVÝ KEČUP 700 g",
+      "description": "Heinz Kečup",
+      "price": "64.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020257084"
+    },
+    {
+      "title": "PANZANI SPAGHETTI 500 g",
+      "description": "Panzani Těstoviny",
+      "price": "29.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001009753926"
+    },
+    {
+      "title": "NESCAFÉ DOLCE GUSTO FLAT WHITE 187g",
+      "description": "NDG",
+      "price": "119.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020226073"
+    },
+    {
+      "title": "NDG LATTE MACCHIATO 183,2 g",
+      "description": "NDG",
+      "price": "119.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018378202"
+    },
+    {
+      "title": "RADEGA. RAZNA 10 0,5 l, SKLO",
+      "description": "Radegast Rázná 10",
+      "price": "13.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000112258"
+    },
+    {
+      "title": "PILSNER URQUELL 0,5l PLECH",
+      "description": "Pilsner Urquell",
+      "price": "28.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000111978"
+    },
+    {
+      "title": "BARAO DE VILAR TAWNY PORT 19,5% 50 cl",
+      "description": "Barao de vilar tawny",
+      "price": "219.9",
+      "page": 8,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009208"
+    },
+    {
+      "title": "SMETANITO GIGA SMETANOVÉ 200g",
+      "description": "Smetanito",
+      "price": "43.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013242232"
+    },
+    {
+      "title": "KABANOS EXLUSIVE SE SYREM 120g",
+      "description": "Snack It! Kabanos Exclusive",
+      "price": "44.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020032789"
+    },
+    {
+      "title": "DOVE DEO ORIGIN. 150ml",
+      "description": "Dove Deodorant",
+      "price": "79.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001010955814"
+    },
+    {
+      "title": "JÄGERMEISTER 35% 0,7l",
+      "description": "Jagermeister",
+      "price": "299.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000090624"
+    },
+    {
+      "title": "PEPSI 2.25l",
+      "description": "Pepsi",
+      "price": "29.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130296010"
+    },
+    {
+      "title": "MATTONI VISI. JP PŘÍCH. CIT. MRK. POMERANČ 0,7 L",
+      "description": "Mattoni Vision",
+      "price": "19.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009266"
+    },
+    {
+      "title": "MATTONI VISI. JP PŘÍCH. ŠVE. BRO. MĚSÍČ. LÉK. 0,7L",
+      "description": "Mattoni Vision",
+      "price": "19.9",
+      "page": 5,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009268"
+    },
+    {
+      "title": "TS HERKULES KR. 100G",
+      "description": "Tesco Herkules",
+      "price": "19.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120508750"
+    },
+    {
+      "title": "SUNKA DUSENA V PA.NEJ.J.100g",
+      "description": "Vepřová šunka dušená v páře",
+      "price": "29.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130008284"
+    },
+    {
+      "title": "VIDE.MINIPARECKY 200g",
+      "description": "Vídeňské minipárečky",
+      "price": "44.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018923402"
+    },
+    {
+      "title": "VIDE.MINIPARECKY SE SYREM 200g",
+      "description": "Vídeňské minipárečky se sýrem",
+      "price": "44.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019057526"
+    },
+    {
+      "title": "TS MLETÉ MASO VEPŘOVÉ 500 g",
+      "description": "Tesco Mleté maso z vepřové plece",
+      "price": "59.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018341497"
+    },
+    {
+      "title": "TS KACHNA CHLAZE NA",
+      "description": "Kachna chlazená",
+      "price": "89.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001006439250"
+    },
+    {
+      "title": "PAMPERS PREMIUM VP S2 MINI 68 ks",
+      "description": "Pampers PC VP",
+      "price": "0",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020259075"
+    },
+    {
+      "title": "PAMPERS PREMIUM MAXI 52ks",
+      "description": "Pampers PC VP",
+      "price": "369.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018798246"
+    },
+    {
+      "title": "HAB.SKLEPY TRAMIN CERVENY 0.75l",
+      "description": "Habánské sklepy",
+      "price": "89.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020054467"
+    },
+    {
+      "title": "TS VEPROVA PANEN KA",
+      "description": "Tesco Vepřová panenka",
+      "price": "219.9",
+      "page": 4,
       "product_url": null
     },
     {
-      "title": "Jumanji Refresh Hra společensk",
-      "description": "Jumanji",
-      "price": "349",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100687399"
+      "title": "TS KRŮTÍ PRSNÍ ŘÍZEK PLÁTKY 400g",
+      "description": "Tesco Krůtí prsní řízek plátky",
+      "price": "98.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120544268"
     },
     {
-      "title": "Výbušná koťátka Hra společensk",
-      "description": "Všechny hračky",
-      "price": "429",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100658683"
+      "title": "TS KURECI STEHNA SPODNI",
+      "description": "Tesco Kuřecí stehna spodní",
+      "price": "89.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005390125"
     },
     {
-      "title": "Zuru Oosh Potions Slime Combo",
-      "description": "Zuru Oosh Potions Slime Combo Sliz",
-      "price": "379",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100596515"
+      "title": "TS KURECI STEHNA HORNI",
+      "description": "Tesco Kuřecí stehna horní",
+      "price": "89.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005390118"
     },
     {
-      "title": "LEGO 11506 HOUPAJÍCÍ SE ROSTLI",
-      "description": "LEGO® Botanicals 11506 Houpající se rostlinky",
-      "price": "329",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101026319"
+      "title": "TESCO LOSOS OBECNÝ FILET S KŮŽÍ",
+      "description": "TESCO LOSOS OBECNY FILET S KUZI",
+      "price": "32.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105000934"
     },
     {
-      "title": "RAIL KING SET VLAKOVY MALY",
-      "description": "Rail King Souprava vláčků malá",
-      "price": "179",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100608295"
+      "title": "ORION VÁNOČNÍ KOLEKCE ČERVENÁ 351 g",
+      "description": "Orion Kolekce",
+      "price": "",
+      "page": 4,
+      "product_url": null
     },
     {
-      "title": "Monster High Módní panenka",
-      "description": "",
-      "price": "399",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100863811"
+      "title": "COCA COLA PLECH 200 ml",
+      "description": "Coca-Cola",
+      "price": "9.9",
+      "page": 16,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020380512"
     },
     {
-      "title": "UNO F1 KARETNÍ HRA",
-      "description": "UNO F1 karetni hra",
-      "price": "149",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101007874"
+      "title": "COCA COLA ZERO PLECH 200 ml",
+      "description": "Coca-Cola",
+      "price": "9.9",
+      "page": 16,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020380513"
     },
     {
-      "title": "LEGO 40725 Třešňové květy",
-      "description": "LEGO® 40725 Třešňové květy*",
-      "price": "259",
-      "page": 8,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100825950"
+      "title": "ONDRÁŠOVKA PŘÍCH. LES.OVOCE 1.5 L",
+      "description": "Ondrášovka",
+      "price": "12.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019506741"
     },
     {
-      "title": "HARIBO MERRY CHRISTM. MI. ŽE. OV. PŘÍCH. 250 g",
-      "description": "Haribo Merry Chrismas",
-      "price": "69.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020060849"
+      "title": "JUPI SIRUP JAHODA 0,7 L PET",
+      "description": "Jupí Sirup",
+      "price": "32.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012299824"
     },
     {
-      "title": "ZIMNI MINIS MIX 400g",
-      "description": "Jarní Minis mix",
-      "price": "129.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130321586"
+      "title": "LIPTON EARL GREY AROMATIZOVANÝ 92 SÁČKŮ 138 g",
+      "description": "LIPTON ALL",
+      "price": "104.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105001552"
     },
     {
-      "title": "MILKA SNĚHULÁK 50g",
-      "description": "Milka Sněhulák",
+      "title": "LIPTON YELLOW LABEL 200g",
+      "description": "LIPTON ALL",
+      "price": "104.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120723915"
+    },
+    {
+      "title": "ORION KOFILA OPLATKA S PŘÍCH. CAPPUCINO 42 g",
+      "description": "Orion Famous Wafers",
+      "price": "9.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124000046"
+    },
+    {
+      "title": "ZLATE POLOMACENE HORKE  100g",
+      "description": "Opavia Zlaté Polomáčené",
+      "price": "19.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005256681"
+    },
+    {
+      "title": "STRÁŽNICKÉ BRAM. PRÍCHUT CESNEK 60 g",
+      "description": "Strážnické brambůrky",
+      "price": "12.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120554331"
+    },
+    {
+      "title": "LAY'S BR LUPÍNKY PŘÍCH SMETANOVÝ SÝR A BYL. 130 g",
+      "description": "Lay's Smažené bramborové lupínky",
+      "price": "36.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105005236"
+    },
+    {
+      "title": "GEISHA MLECNE PRALINKY 150g",
+      "description": "Geisha Pralinky*",
+      "price": "89.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000007219"
+    },
+    {
+      "title": "STAROPRAMEN 10 0.5 L",
+      "description": "Staropramen 10",
+      "price": "11.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130911543"
+    },
+    {
+      "title": "GIANA ANANAS PLÁTKY V ANANAS. ŠŤÁVĚ 565 g/340g",
+      "description": "Giana ovoce",
       "price": "39.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020166189"
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105011116"
     },
     {
-      "title": "MILKA PRASKAJÍCÍ BONBONY 86 g",
-      "description": "Milka Bonbons Knister",
-      "price": "59.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105026189"
+      "title": "HALALI 320g/160g HAME SKLO",
+      "description": "Hamé steril",
+      "price": "29.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007348995"
     },
     {
-      "title": "KINDER ČOKOLÁDA SRDCE 37 g",
-      "description": "Kinder Čokoláda Srdce",
-      "price": "49.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020229168"
+      "title": "MERCI FINEST SELECTI.MIX250g",
+      "description": "Merci Dezert",
+      "price": "109.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000007530"
     },
     {
-      "title": "ORION ARAB. ŽELÉ S OVOCN. PŘÍCHU. POLO. V HČ 209 g",
-      "description": "Orion Arabesky želé polomáčené",
-      "price": "119.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111270019"
+      "title": "VP KOZEL 10 PLECH 0,5 l",
+      "description": "Velkopopovický Kozel",
+      "price": "16.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012433808"
     },
     {
-      "title": "ORION SALONKY BANÁNY V ČOKOLÁ. S PŘÍCHUTÍ 340 g",
-      "description": "Orion Salonky",
-      "price": "149.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105030672"
+      "title": "BIRELL ACTIVE ZEL.ČAJ, BROSKEV 0,5 L PLECH",
+      "description": "Birell Active",
+      "price": "18.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020371144"
     },
     {
-      "title": "ZLATÝ KAPR ROLNIČKA 42g",
-      "description": "Orion Zlatý kapr",
+      "title": "CINZANO BIANCO 0.75l",
+      "description": "Cinzano",
+      "price": "0",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018138783"
+    },
+    {
+      "title": "FINLANDIA VODKA 40% 0,7l",
+      "description": "Finlandia Vodka",
+      "price": "299.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000089246"
+    },
+    {
+      "title": "LIPTON PŘÍCH.BROSKEV 1.5 L",
+      "description": "Lipton Ledový čaj",
+      "price": "24.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120396448"
+    },
+    {
+      "title": "PROUD PIVO LEŽÁK 0.33 L",
+      "description": "Proud",
+      "price": "18.9",
+      "page": 15,
+      "product_url": null
+    },
+    {
+      "title": "TS VEPROVA KYTA BK 1K SM.VAC",
+      "description": "Tesco Vepřová kýta bez kosti",
+      "price": "54.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130821639"
+    },
+    {
+      "title": "TS VANOCKA S R. A MAN.500g",
+      "description": "TS vánočka s rozinkami a mandlemi",
       "price": "39.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020165734"
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120598837"
     },
     {
-      "title": "ORION LENTILKY VÁNOČNÍ 120 g",
-      "description": "Orion Lentilky Vánoční",
-      "price": "49.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105030670"
+      "title": "KRALOVSKY SEKT BRUT 0.75l",
+      "description": "Královský Sekt",
+      "price": "0",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020320026"
     },
     {
-      "title": "TESCO PERNÍKY S CUKROVOU POLEVOU POLOMÁČENÉ 190 g",
-      "description": "Tesco Perníky",
-      "price": "29.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126001031"
+      "title": "KRALOVSKY SEKT DEMI SEC 0.75l",
+      "description": "Královský Sekt",
+      "price": "89.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020320025"
     },
     {
-      "title": "MILA MINI ŠIŠKY 100 g",
-      "description": "Mila Mini šišky",
-      "price": "59.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020234473"
-    },
-    {
-      "title": "LINDT NUXOR MLÉ. ČOKOLÁDÁ S PRAŽ. LÍS. OŘECHY 75 g",
-      "description": "Lindt Nuxor",
+      "title": "FINEST PROSECCO D.O.C. 0.75L",
+      "description": "Tesco Finest Prosecco",
       "price": "149.9",
-      "page": 12,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268936"
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100267973"
     },
     {
-      "title": "HOLLANDIA ORIGI. SELSKÝ JOGURT BK BIFI 400 g",
-      "description": "Hollandia Jogurt",
-      "price": "21.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007212"
+      "title": "COCA-COLA 1,5l PET",
+      "description": "Coca-Cola",
+      "price": "0",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120538178"
     },
     {
-      "title": "TESCO TĚSTOVINY S PAPR. OMÁČK. A KUŘ. MASEM 400 g",
-      "description": "Tesco Těstoviny s paprikovou omáčkou a kuřecím masem",
-      "price": "69.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105460119"
+      "title": "COCA-COLA S KRÉM. VANILKOVOU PŘÍCHUTÍ 1,5 L",
+      "description": "Coca-Cola",
+      "price": "32.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128008648"
     },
     {
-      "title": "TESCO VEPŘOVÉ KOTLETY S BRAM. KAŠÍ 400 g",
-      "description": "Výhodné menu hotové jídlo",
-      "price": "69.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007699"
+      "title": "HELLMANN´S TATARSKÁ OMÁČKA 405 ml",
+      "description": "Hellmann''s",
+      "price": "49.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018642167"
     },
     {
-      "title": "TESCO SVÍČKOVÁ NA SMETANĚ S KNEDLÍKY 400 g",
-      "description": "Tesco Svíčková na smetaně s knedlíky",
-      "price": "69.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105014439"
-    },
-    {
-      "title": "VAJÍČKOVÝ SALÁT 140 g",
-      "description": "Gastro Balený salát",
+      "title": "TS POMERANČE 1 kg",
+      "description": "Tesco Pomeranče",
       "price": "29.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020142686"
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013564617"
     },
     {
-      "title": "MEXICKÝ SALÁT 140 g",
-      "description": "Gastro Balený salát",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120861140"
+      "title": "GH KIWI 1kg",
+      "description": "Grower's Harvest Kiwi",
+      "price": "0",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013010565"
     },
     {
-      "title": "PAŘÍŽSKÝ SALÁT S JOGURTEM 140 g",
-      "description": "Gastro Balený salát",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020003100"
-    },
-    {
-      "title": "CAMPING SALÁT 140 g",
-      "description": "Gastro Balený salát",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120814646"
-    },
-    {
-      "title": "POCHOUTKOVÝ SALÁT 140 g",
-      "description": "Gastro Balený salát",
-      "price": "17.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120062694"
-    },
-    {
-      "title": "VARMUŽA ZAVINÁČE 400 g / 220 g",
-      "description": "Varmuža Zavináče",
+      "title": "TS VEPŘOVÁ PEČENĚ BEZ KOSTI BK 1K SM.VAC",
+      "description": "Tesco Vepřová pečeně bez kosti",
       "price": "69.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105126310"
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130821622"
     },
     {
-      "title": "DANONE KOSTÍCI ČOKOPARTA 107 g",
-      "description": "vybrané Danone Kostíci",
-      "price": "14.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019523144"
+      "title": "OKURKY DELIKATES 670 g/360 g",
+      "description": "Machland okurky",
+      "price": "44.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020324876"
     },
     {
-      "title": "DANONE KOSTÍCI BARVÍCI VANILKA 109 g",
-      "description": "vybrané Danone Kostíci",
-      "price": "14.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019523168"
+      "title": "SVIJANSKY MAZ 11 SV.LEZ. 0,5l",
+      "description": "Svijanský máz 11",
+      "price": "9.9",
+      "page": 1,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001008133477"
     },
     {
       "title": "ACTIVIA BILA 4 x 120 g",
@@ -445,6 +837,13 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019441479"
     },
     {
+      "title": "PRIBINÁČEK KRUPIČKA SE SKOŘICÍ 140 g",
+      "description": "Pribináček Krupička",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105007478"
+    },
+    {
       "title": "PRIBINÁČEK KAKAO 125 g",
       "description": "Pribináček",
       "price": "19.9",
@@ -452,781 +851,760 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001016443049"
     },
     {
-      "title": "ZOTT MONTE 150 g",
-      "description": "Zott Monte",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120252965"
-    },
-    {
-      "title": "BOBÍK MAXI PŘÍCH. ČOKOLÁDY 130 g",
-      "description": "Bobík Maxi",
-      "price": "17.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015844465"
-    },
-    {
-      "title": "BOBÍK MAXI PŘÍCH. VANILKY 130 g",
-      "description": "Bobík Maxi",
-      "price": "17.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015844489"
-    },
-    {
-      "title": "ZOTT MONTE SNACK 29 g",
-      "description": "Zott Monte",
-      "price": "10.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120878184"
-    },
-    {
-      "title": "FLORIAN MIX 2,2% 150 g",
-      "description": "Olma Florian",
-      "price": "7.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020208793"
-    },
-    {
-      "title": "FLORIAN PŘÍCH. JAHODA 2,2% 150 g",
-      "description": "Olma Florian",
-      "price": "7.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020208794"
-    },
-    {
-      "title": "BYSTRICKÁ POMAZÁNKA 200 g",
-      "description": "Bystřická pomazánka",
-      "price": "24.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012302210"
-    },
-    {
-      "title": "BYSTRICKÁ POMAZÁNKA S PAŽITKOU 200 g",
-      "description": "Bystřická pomazánka",
-      "price": "24.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001016218326"
-    },
-    {
-      "title": "TATRA KRAVÍK ML. PRÍCHUT BANÁN 250 ml",
-      "description": "Kravík Ochucené mléko",
-      "price": "14.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120495164"
-    },
-    {
-      "title": "TATRA KRAVÍK ML. PRÍCHUT JAHODA 250 ml",
-      "description": "Kravík Ochucené mléko",
-      "price": "14.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120494608"
-    },
-    {
-      "title": "TATRA KRAVÍK ML. PRÍCHUT VANILKA 250 ml",
-      "description": "Kravík Ochucené mléko",
-      "price": "14.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120494637"
-    },
-    {
-      "title": "EISKAFFEE LEDOVÁ KÁVA 0,5 L",
-      "description": "Eiskaffee Ledová káva",
-      "price": "24.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007546520"
-    },
-    {
-      "title": "EISKAFFEE LEDOVÁ KÁVA LIGHT 0,5 l",
-      "description": "Eiskaffee Ledová káva",
-      "price": "24.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120984046"
-    },
-    {
-      "title": "EISSCHOKO LEDOVÝ COKOLÁDOVÝ NÁPOJ 0,5 l",
-      "description": "Eiskaffee Ledová káva",
-      "price": "24.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019189159"
-    },
-    {
-      "title": "JČ MLÉKO TRVANLIVÉ 1,5% 1 L",
-      "description": "Jihočeské Mléko polotučné",
-      "price": "10.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018131111"
-    },
-    {
-      "title": "MADELAND PLÁTKY 20% FITNESS 100 g",
-      "description": "Madeta Madeland plátky",
-      "price": "29.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120270332"
-    },
-    {
-      "title": "MADELAND PLÁTKY 45% 100 g",
-      "description": "Madeta Madeland plátky",
-      "price": "29.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018382148"
-    },
-    {
-      "title": "LUCINA NADÝCHANÁ SE SMETANOU 140 g",
-      "description": "Lučina Nadýchaná",
-      "price": "39.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014728612"
-    },
-    {
-      "title": "LUCINA NADÝCHANÁ S BYLINKAMI 140 g",
-      "description": "Lučina Nadýchaná",
-      "price": "39.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014728636"
-    },
-    {
-      "title": "LUCINA KOZÍ 150 g",
-      "description": "Lučina Kozí",
-      "price": "59.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020126022"
-    },
-    {
-      "title": "GRAN MORAVIA PORCE 100 g",
-      "description": "Gran Moravia porce",
-      "price": "54.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015653432"
-    },
-    {
-      "title": "RELAX PET 100% JABLKO 1l",
-      "description": "Relax Džus PET",
-      "price": "29.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020046104"
-    },
-    {
-      "title": "KUNÍN TERMIX PRÍCH.KAKAO 90 g",
-      "description": "Kunín Termix",
-      "price": "9.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014193601"
-    },
-    {
-      "title": "KUNÍN TERMIX PRÍCH.VANILKA 90 g",
-      "description": "Kunín Termix",
-      "price": "9.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014193595"
-    },
-    {
-      "title": "HRUŠKY CONFERENCE kg",
-      "description": "Hrušky Conference",
-      "price": "34.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120397580"
-    },
-    {
-      "title": "TS ANGLICKÁ SLANINA PEČENÁ SHAVED 100 g",
-      "description": "Tesco Anglické slanina",
-      "price": "21.9",
-      "page": 10,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/172867"
-    },
-    {
-      "title": "ACTIVIA NÁPOJ LESNÍ PLODY 280 g",
-      "description": "Activia nápoj",
-      "price": "21.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018019020"
-    },
-    {
-      "title": "ACTIVIA NÁPOJ JAHODA, KIWI 280 g",
-      "description": "Activia nápoj",
-      "price": "21.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018019013"
-    },
-    {
-      "title": "ACTIVIA NÁPOJ ZERO BROSKEV, AN., BAN. 270 g",
-      "description": "Activia nápoj",
-      "price": "21.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020314393"
-    },
-    {
-      "title": "VODKA 42 42% 0,5 l",
-      "description": "B42V Eccentric vodka",
-      "price": "159.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013840803"
-    },
-    {
-      "title": "VODKA 42 AIR LIME/MINT 42% 0,5l",
-      "description": "B42V Eccentric vodka",
-      "price": "159.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020005625"
-    },
-    {
-      "title": "VODKA42 GR.42%0.5l",
-      "description": "B42V Eccentric vodka",
-      "price": "159.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130336027"
-    },
-    {
-      "title": "LOTUS BISCOFF KARAMELIZOVANÁ SUŠENKA 200 g",
-      "description": "Lotus Biscoff Sušenky",
-      "price": "31.9",
-      "page": 10,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007223"
-    },
-    {
-      "title": "TS SALÁT LEDOVÝ ks",
-      "description": "Tesco Ledový salát",
-      "price": "24.9",
-      "page": 10,
-      "product_url": null
-    },
-    {
-      "title": "PRAZSKA SUNKA NE J.JAK.SH.100g",
-      "description": "Pražská šunka nejvyšší jakosti",
-      "price": "25.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019226243"
-    },
-    {
-      "title": "TS KURECI STEHNA UZENA 340g",
-      "description": "Tesco Kuřecí stehna uzená",
-      "price": "36.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120352610"
-    },
-    {
-      "title": "TS KURECI KRIDLA UZENA 300g",
-      "description": "Tesco Kuřecí křídla uzená",
-      "price": "44.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120352627"
-    },
-    {
-      "title": "AMALKA SUNKA NEJV.JAK. 100g",
-      "description": "Amálka šunka nejvyšší jakosti",
-      "price": "26.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020166803"
-    },
-    {
-      "title": "TS KABANOS S VEPŘOVÝM MASEM 120g",
-      "description": "Tesco Kabanos s vepřový masem",
-      "price": "38.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020289261"
-    },
-    {
-      "title": "TS KABANOS S DRŮBEŽÍM MASEM 120g",
-      "description": "Tesco Kabanos s drůbežím masem",
-      "price": "38.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020289260"
-    },
-    {
-      "title": "TS MLETÉ MASO MÍCHANÉ 20%TUKU 500 g",
-      "description": "Tesco Mleté maso míchané",
-      "price": "74.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018341510"
-    },
-    {
       "title": "GALBANI MOZZARELLA 125 g",
       "description": "Galbani Mozzarella",
       "price": "25.9",
-      "page": 4,
+      "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019184475"
     },
     {
       "title": "GALBANI MINI MOZZARELLA 150 g",
       "description": "Galbani Mozzarella",
       "price": "38.9",
-      "page": 4,
+      "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019531729"
     },
     {
-      "title": "KUNÍN SMETANA KE ŠLEHÁNÍ 31% 200 g",
-      "description": "Kunín Šlehačka",
+      "title": "SURIMI TYČINKY 100 g Santa Bremor",
+      "description": "Surimi tyčinky",
       "price": "24.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007300238"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020021850"
     },
     {
-      "title": "KINDER SURPRISE MA.DÍVČÍ 100g",
-      "description": "Kinder Maxi Surprise",
-      "price": "134.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020207472"
+      "title": "KYSANÉ ZELÍ V NÁLEVU 500 g/350 g",
+      "description": "Kysané zelí v nálevu",
+      "price": "24.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120397205"
     },
     {
-      "title": "COCCOLINO TEKUTÝ PRA.PŘÍ.BAR.PRÁ. 68 PRANÍ 2,72 L",
-      "description": "Coccolino Prací gel",
-      "price": "",
-      "page": 4,
-      "product_url": null
-    },
-    {
-      "title": "TS VEPROVA PECENE BK 360g",
-      "description": "Tesco Vepřová pečeně bez kosti plátky",
-      "price": "64.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018908256"
-    },
-    {
-      "title": "TS KURE CELE CHLAZENE",
-      "description": "Tesco Kuře celé",
-      "price": "0",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012124188"
-    },
-    {
-      "title": "NESCAFE GOLD 200 g",
-      "description": "NESCAFÉ GOLD 200G",
-      "price": "199.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000117031"
-    },
-    {
-      "title": "NESCAFE GOLD CREMA 200g",
-      "description": "NESCAFÉ GOLD 200G",
-      "price": "199.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120463536"
-    },
-    {
-      "title": "TESCO CHRISTMAS OŘECHY PRAŽENÉ V MIX ČOKO. 200 g",
-      "description": "Tesco Vánoční ořechy v čokoládě pražené",
-      "price": "99.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105015140"
-    },
-    {
-      "title": "TESCO FINEST PRAŽ. A KARAMEL. PEKANY 100 g",
-      "description": "Tesco Finest pekany v karamelu",
-      "price": "79.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101056005"
-    },
-    {
-      "title": "MIX PRAŽENÝCH A UZENÝCH OŘECHŮ A KUKUŘICE 140 g",
-      "description": "Mix pražených a uzených ořechů",
-      "price": "129.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100985273"
-    },
-    {
-      "title": "PEKÁRNA A CUKRÁ. HOŘOVICE ROHLÍČ. VANI. PŘÍ. 250 g",
-      "description": "Rohlíčky s vanilkovou příchutí",
-      "price": "89.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128008287"
-    },
-    {
-      "title": "PEK. A CUK. HOŘ. LINECKÉ KYTIČKY S MÁSLEM 250 g",
-      "description": "Linecké kytičky s máslem",
-      "price": "89.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111270823"
-    },
-    {
-      "title": "MAXI FRANCOUZSKÁ BAGETA 252g",
-      "description": "Maxi francouzská bageta",
-      "price": "14.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020356218"
-    },
-    {
-      "title": "VANOCNI PASTIKOVA BONBONIERA 150g",
-      "description": "Vánoční paštiková bonboniéra",
-      "price": "79.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020281437"
-    },
-    {
-      "title": "BURGUNDA",
-      "description": "Sváteční burgunda",
+      "title": "TS KNEDLÍK 400 g HOUSKOVÝ",
+      "description": "Tesco Houskový knedlík",
       "price": "23.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020282277"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020277033"
     },
     {
-      "title": "PRÉSIDENT SNACK A LA FRANCAISE BLANC 180 g",
-      "description": "Président Snack a La' Francaise",
-      "price": "64.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018513115"
+      "title": "TS BRAMBOROVÝ KNEDLÍK 400 g",
+      "description": "Tesco Bramborový knedlík",
+      "price": "31.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019472800"
     },
     {
-      "title": "TESCO FINEST LOSOS. CARPACCIO S PARMIGI. 119 g",
-      "description": "Tesco Finest losos carpaccio",
-      "price": "109.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009397"
+      "title": "SARDELOVÁ PASTA 60 g",
+      "description": "Rybex Sardelová pasta",
+      "price": "25.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001010748294"
     },
     {
-      "title": "KOLIBA JADEL PAŘENÝ SÝR NATUR 200 g",
-      "description": "Koliba Jadel pařený sýr",
+      "title": "FANTASIA KRUPY S MLÉCNOU COKO. 106 g",
+      "description": "Danone Fantasia",
+      "price": "16.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018443160"
+    },
+    {
+      "title": "FANTASIA SLAZENÝ BÍLÝ JOGURT S JAHODAMI 118 g",
+      "description": "Danone Fantasia",
+      "price": "16.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009530"
+    },
+    {
+      "title": "ACTIMEL PRÍCHUT JAHODA 8x100 g",
+      "description": "Actimel",
       "price": "79.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105012484"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015445167"
     },
     {
-      "title": "GRAN MORAVIA CRI CRI TVRDÝ SÝR PEČENÝ 15 g",
-      "description": "Gran Moravia Cri Cri",
-      "price": "21.9",
-      "page": 11,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111272366"
-    },
-    {
-      "title": "GLADE AEROS. OSV VZD. TWI. APP. & CINNAMON 300 ml",
-      "description": "Glade Twinkling Apple & Cinnamon osvěžovač vzduchu",
-      "price": "69.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007940"
-    },
-    {
-      "title": "GLADE REEDS VON. TYČI. TWIN. APP. & CINNAMON 50 ml",
-      "description": "Glade Twinkling Apple & Cinnamon vonné tyčinky",
-      "price": "129.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007962"
-    },
-    {
-      "title": "GLADE SVÍČKA WINTER FIRESIDE NIGHTS 112 g",
-      "description": "Glade Winter Fireside Nights parfémovaná svíčka",
-      "price": "109.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007946"
-    },
-    {
-      "title": "GLADE MAXI SVÍČ. TWINKLING APPLE & CINNAMON 204 g",
-      "description": "Glade Maxi Twinkling Apple & Cinnamon parfémovaná svíčka",
-      "price": "179.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007954"
-    },
-    {
-      "title": "GLADE AUTO. SPR. NÁPLŇ CREAMY HOT CHOCOLATE 269 ml",
-      "description": "Glade Creamy Hot Chocolate náplň do osvěžovače vzduchu",
-      "price": "119.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007978"
-    },
-    {
-      "title": "GLADE ELEK. OSV. VZD. A NÁP. FES. MULL. WINE 20 ml",
-      "description": "Glade Festive Mulled Wine elektrický tekutý osvěžovač vzduchu",
-      "price": "119.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007983"
-    },
-    {
-      "title": "GLADE ONE OSVĚŽ. VZDU. TWIN. APP. & CINNAMON 20 ml",
-      "description": "Glade One Twinkling Apple & Cinnamon opakovaně použitelný osvěžovač vzduchu",
-      "price": "129.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007998"
-    },
-    {
-      "title": "GLADE ONE NÁPLŇ OSV. VZD. TWINK. APP. CINN. 10 ml",
-      "description": "Glade One refill",
+      "title": "ACTIMEL PRÍCHUT LESNÍ OVOCE 8x100 g",
+      "description": "Actimel",
       "price": "79.9",
-      "page": 16,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007992"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019623776"
     },
     {
-      "title": "TYČINKA SWEET CHILLI S KUŘECÍM MASEM 89 g",
-      "description": "Tyčinka sweet chilli s kuřecím masem",
-      "price": "0",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020375296"
+      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO 500 g",
+      "description": "Valašské Kefírové mléko nízkotučné",
+      "price": "18.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007174631"
     },
     {
-      "title": "FIT BAGETKA S KVÁSKEM 72 g",
-      "description": "Fit bagetka s kváskem",
-      "price": "0",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020313491"
+      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO JAHODA 450 g",
+      "description": "Valašské Kefírové mléko nízkotučné",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011989344"
     },
     {
-      "title": "KOBLIHA S MERUŇKOVÝM DŽEMEM 65g",
-      "description": "Kobliha s meruňkovým džemem",
-      "price": "0",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020263948"
+      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO MERUŇKA 450 g",
+      "description": "Valašské Kefírové mléko nízkotučné",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011989399"
     },
     {
-      "title": "TS ZÁVIN JABLECNÁ NÁPLN 400g",
-      "description": "Tesco závin",
-      "price": "39.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020241519"
+      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO VIŠEŇ 450 g",
+      "description": "Valašské Kefírové mléko nízkotučné",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015644324"
     },
     {
-      "title": "TS ZÁVIN MAKOVÁ NÁPLN 400g",
-      "description": "Tesco závin",
-      "price": "39.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020241518"
+      "title": "VALAŠSKÁ KYŠKA 400 g",
+      "description": "VALASSKA KYSKA",
+      "price": "15.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018724559"
     },
     {
-      "title": "TS ZÁVIN TVAROHOVÁ NÁPLN 400g",
-      "description": "Tesco závin",
-      "price": "39.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020241520"
-    },
-    {
-      "title": "7 DAYS CROISSANT DOUBLE MAX KAKAO VANILKA 80 g",
-      "description": "Croissant 7Days",
-      "price": "0",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009443"
-    },
-    {
-      "title": "7 DAYS CROISSANT DOUBLE MAX VANI. PŘÍCH.&VIŠEŇ 80g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009354"
-    },
-    {
-      "title": "7 DAYS CROISSANT DOUBLE MAX VANI. JAHODA 80 g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008987"
-    },
-    {
-      "title": "7 DAYS CROISSANT DO.MAX S KOKOS.- KAKAO. NÁP. 80 g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008990"
-    },
-    {
-      "title": "7 DAYS CROISSANT MAX S KOUSKY ČOKOLÁDY 70 g",
-      "description": "Croissant 7Days",
+      "title": "KUNÍN POHÁR PŘÍCH. ČOKOLÁDA 150 g",
+      "description": "Kunín Smetanový pohár",
       "price": "13.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008988"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020329645"
     },
     {
-      "title": "7 DAYS CROISSANT MAX PŘÍCH. CRÈME BRÛLÉE 80 g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105010001"
+      "title": "KUNÍN POHÁR PŘÍCH. BORŮVKA 150 g",
+      "description": "Kunín Smetanový pohár",
+      "price": "13.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020314490"
     },
     {
-      "title": "7DAYS CROISSANT PEA. MAX S ARAŠ. PŘÍCHUTÍ 80 g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111273656"
+      "title": "MULLER RISO JAHODA 200 g",
+      "description": "Müller Riso",
+      "price": "15.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000123902"
     },
     {
-      "title": "7 DAYS CROISSANT MAX S KAKAOVOU NÁPLNÍ 80 g",
-      "description": "Croissant 7Days",
-      "price": "14.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009446"
+      "title": "ZOTT JOGOBELLA SPECIAL 150 g",
+      "description": "Zott Jogobella",
+      "price": "0",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018721114"
     },
     {
-      "title": "TS HROZNY BÍLÉ BEZPECKOVÉ 500g",
-      "description": "Tesco Hrozny bílé bezpeckové",
-      "price": "59.9",
-      "page": 3,
-      "product_url": null
+      "title": "ZOTT JOGOBELLA STANDARD 150 g",
+      "description": "Zott Jogobella",
+      "price": "0",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000125302"
     },
     {
-      "title": "TS ROHLÍČKY LIN. POLOMÁČENÉ NÁPLŇ OVOCNÁ 210 g",
-      "description": "Linecké rohlíčky + koláčky",
+      "title": "ZOTT JOGOBELLA EXOTIC 150 g",
+      "description": "Zott Jogobella",
+      "price": "0",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020031015"
+    },
+    {
+      "title": "MADETA ROMADUR 100 g",
+      "description": "Madeta Romadur Měkký zrající sýr",
       "price": "23.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020296572"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000138104"
     },
     {
-      "title": "TS ROHLÍČKY LINECKÉ POLOMÁČENÉ 170 g",
-      "description": "Linecké rohlíčky + koláčky",
-      "price": "23.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020296573"
+      "title": "MADETA BLATÁCKÉ ZLATO 120 g",
+      "description": "Blaťácké Zlato",
+      "price": "32.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000136278"
     },
     {
-      "title": "TS LINECKÉ KOLÁČKY 150 g",
-      "description": "Linecké rohlíčky + koláčky",
-      "price": "23.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020296571"
+      "title": "SMETANITO SMETANOVÉ 150 g",
+      "description": "Smetanito",
+      "price": "34.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012537896"
     },
     {
-      "title": "PENAM CHOLUPÁŘS. BOCHNÍK 375 g",
-      "description": "Chléb chalupářský",
-      "price": "24.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111210309"
+      "title": "SMETANITO SE ŠUNKOU 150 g",
+      "description": "Smetanito",
+      "price": "34.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012538251"
     },
     {
-      "title": "ÖLZ TOUSTOVÝ CHLÉB SVĚTLÝ 500g",
-      "description": "OLZ toustový chléb",
-      "price": "39.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288721"
-    },
-    {
-      "title": "ÖLZ TOUSTOVÝ CHLÉB SVETLÝ 250g",
-      "description": "OLZ toustový chléb",
-      "price": "25.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288717"
-    },
-    {
-      "title": "ÖLZ TOUSTOVÝ CHLÉB VÍCEZRNNÝ 500 g",
-      "description": "OLZ toustový chléb",
-      "price": "39.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288718"
-    },
-    {
-      "title": "ÖLZ TOUSTOVÝ CHLÉB VÍCEZRNNÝ 250 g",
-      "description": "OLZ toustový chléb",
-      "price": "25.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020288719"
-    },
-    {
-      "title": "MARLENKA 800g MA",
-      "description": "Marlenka dort",
-      "price": "244.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018968243"
-    },
-    {
-      "title": "MARLENKA KAKAO 8 00g MA",
-      "description": "Marlenka dort",
-      "price": "244.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018968250"
-    },
-    {
-      "title": "TS POMERANČE 1 kg",
-      "description": "Tesco Pomeranče",
+      "title": "SEDLČ. HERMELÍN FIGURA 100 g",
+      "description": "Sedlčanský Hermelín",
       "price": "29.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013564617"
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015853030"
     },
     {
-      "title": "KVĚTÁK ks",
-      "description": "Květák",
-      "price": "44.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012693080"
+      "title": "SEDLČ. HERMELÍN ORIGINÁL 100 g",
+      "description": "Sedlčanský Hermelín",
+      "price": "28.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000131136"
     },
     {
-      "title": "CITRÓNY kg",
-      "description": "Citróny",
+      "title": "SEDLC.HERMELÍN SMETANOVÝ 100 g",
+      "description": "Sedlčanský Hermelín",
+      "price": "29.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005236676"
+    },
+    {
+      "title": "LIPÁNEK PLÁTKY 100 g",
+      "description": "Madeta Plátkový sýr",
+      "price": "29.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019184765"
+    },
+    {
+      "title": "J.WALKER BLACK L ABEL 40% 0,7l",
+      "description": "Johnnie Walker Black Label",
+      "price": "699",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005107181"
+    },
+    {
+      "title": "GENTLEMAN JACK 40 %, 0,7 l",
+      "description": "Jack Daniel's Gentleman Jack",
+      "price": "699",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018447922"
+    },
+    {
+      "title": "JACK DANIEL´S DARKOVE BALENI 40 %, 0,7 l",
+      "description": "Jack Daniel's Dárkové balení",
+      "price": "839",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001017369157"
+    },
+    {
+      "title": "STARÁ MYSLIVECKÁ DEGUSTAČNÍ SADA DÁRKOVÉ BALENÍ",
+      "description": "Stara myslivecka sada",
+      "price": "329.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111272237"
+    },
+    {
+      "title": "BAILEYS CHOCOLATE LIKÉR 15,7% 500 ml",
+      "description": "Baileys chocolate",
+      "price": "399.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105053006"
+    },
+    {
+      "title": "CAPTAIN MORGAN SPICED BARREL 35 %, 1,5 l",
+      "description": "Captain morgan 1,5l",
+      "price": "849",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020040723"
+    },
+    {
+      "title": "TESCO FINEST VAJ. LIK. PŘÍCH. VANI. 15% 500 ml",
+      "description": "TF vajecny liker",
+      "price": "199.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124001247"
+    },
+    {
+      "title": "TULLAMORE DEW 40 %, 0,7 l A SKLENIČKA",
+      "description": "Tullamore 0,7l DB",
+      "price": "499.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020341632"
+    },
+    {
+      "title": "PILSNER URQUELL METR 6x0,5l PLECH",
+      "description": "Pilsner Urquell dárkovém balení",
+      "price": "245.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020356712"
+    },
+    {
+      "title": "BUDĚJOVICKÝ BUDVAR DÁRKOVÁ SADA",
+      "description": "VB Budvar dárková sada",
+      "price": "169.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111272326"
+    },
+    {
+      "title": "TATRATEA ORIGINAL LIGHT 35% 700 ml",
+      "description": "Tatratea Original Light",
+      "price": "549",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105529826"
+    },
+    {
+      "title": "KRUŠOVICE BOHÉM LEŽ. SV. PL. 8 x 500 ml + PŮLLITR",
+      "description": "Krušovice Bohém Dárkové balení",
+      "price": "249.9",
+      "page": 13,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009209"
+    },
+    {
+      "title": "DANONE KOSTÍCI ČOKOPARTA 107 g",
+      "description": "vybrané Danone Kostíci",
+      "price": "14.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019523144"
+    },
+    {
+      "title": "DANONE KOSTÍCI BARVÍCI VANILKA 109 g",
+      "description": "vybrané Danone Kostíci",
+      "price": "14.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019523168"
+    },
+    {
+      "title": "ZOTT MONTE 150 g",
+      "description": "Zott Monte",
+      "price": "19.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120252965"
+    },
+    {
+      "title": "ROHLÍK ŽITNÝ 60 g",
+      "description": "Žitný rohlík",
       "price": "0",
       "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012692762"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020340181"
     },
     {
-      "title": "SF - PAPRIKA BÍLÁ kg",
-      "description": "Paprika bílá",
-      "price": "54.9",
+      "title": "CROISSANT MÁSLOVÝ 52 g",
+      "description": "Croissant máslový",
+      "price": "0",
       "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019602559"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130435872"
     },
     {
-      "title": "TS MANDLE BLANŠÍROVANÉ PLÁTKY 100 g",
-      "description": "vybrané Tesco ořechy a ovoce k pečení",
+      "title": "TS POMELO ks",
+      "description": "Tesco Pomelo",
+      "price": "0",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012891561"
+    },
+    {
+      "title": "POMELO ČERVENÉ ks",
+      "description": "Tesco Pomelo červené",
       "price": "29.9",
       "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100241823"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130436220"
     },
     {
-      "title": "TS VLAŠSKÉ OŘECHY 200 G",
+      "title": "TS CHLEB TOUSTOV SVETLY 500g",
+      "description": "TS chléb toustový světlý",
+      "price": "23.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596897"
+    },
+    {
+      "title": "TS CHLEB TOUSTOVY TMAVY VICEZRNNY 500g",
+      "description": "TS chléb troustový vícezrnný",
+      "price": "23.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596908"
+    },
+    {
+      "title": "ODKOLEK SLOVANS. SE. CHLÉB VÍCEZ. KRÁJENÝ 400 g",
+      "description": "Chléb slovanský",
+      "price": "27.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105002460"
+    },
+    {
+      "title": "ODKOLEK SLOVAN. KRAJÁNEK CHLÉB PŠEN. KRÁJ.400 g",
+      "description": "Chléb slovanský",
+      "price": "29.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105002492"
+    },
+    {
+      "title": "ODKOLEk SLOVAN. ŽITO CHLÉB ŽITNÝ KRÁJENÝ 400 g",
+      "description": "Chléb slovanský",
+      "price": "29.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009118"
+    },
+    {
+      "title": "TRANCETTO S NÁPLNÍ JOGURTOVO JAHODOVOU 280gRB",
+      "description": "Trancetto",
+      "price": "39.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007335919"
+    },
+    {
+      "title": "TRANCETTO CACAO 280g RB",
+      "description": "Trancetto",
+      "price": "39.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007335957"
+    },
+    {
+      "title": "TS STROUHANKA 500 g",
+      "description": "Tesco Strouhanka",
+      "price": "16.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020267088"
+    },
+    {
+      "title": "TORTILLA TORTIL. PLACKY Z PŠENIČ. MOUKY 8 x 30 g",
+      "description": "Tortillové placky",
+      "price": "29.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268405"
+    },
+    {
+      "title": "TORTILLY PŠENIČNÉ 240 g",
+      "description": "Tortillové placky",
+      "price": "27.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020322173"
+    },
+    {
+      "title": "TORTILLY CELOZRNNÉ 240 g",
+      "description": "Tortillové placky",
+      "price": "29.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020322172"
+    },
+    {
+      "title": "ANANAS ks",
+      "description": "Ananas",
+      "price": "39.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012692946"
+    },
+    {
+      "title": "JABLKA RED DELICIOUS kg",
+      "description": "Jablka Red Delicious",
+      "price": "29.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013423181"
+    },
+    {
+      "title": "TS MANDLE PRAŽENE V MEDU A SE SKORICI 110 g",
+      "description": "Tesco Mandle pražené a karamelizované s medem a skořicí",
+      "price": "49.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100817797"
+    },
+    {
+      "title": "BONITAS MRAZEM SUŠENÉ JAHODY 30 g",
+      "description": "Bonitas mrazem sušené ovoce 30 g",
+      "price": "42.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101036709"
+    },
+    {
+      "title": "TS KESU JADRA 200 G",
       "description": "všechny Tesco Ořechy 200g",
       "price": "59.9",
       "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100241612"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100547294"
     },
     {
-      "title": "TESCO KEŠU OŘECHY JÁDRA 60 g",
-      "description": "Tesco sušené ovoce a ořechy 35-60g",
-      "price": "22.9",
+      "title": "PAPRIKA ČERVENÁ kg",
+      "description": "Paprika červená",
+      "price": "54.9",
       "page": 3,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/173018"
+      "product_url": null
     },
     {
-      "title": "TESCO FINEST ANTIPASTO PLATTER 188 g",
-      "description": "Tesco Finest Antipasto platter",
-      "price": "174.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009172"
+      "title": "BREF LEMON 3x50 g",
+      "description": "Bref PA 3x50",
+      "price": "69.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120530941"
     },
     {
-      "title": "TF WEST COUNTRY FARMHOUSE CHEDDAR 200 g",
-      "description": "Tesco Finest West County Cheddar",
-      "price": "78.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020153529"
+      "title": "BREF POWER AKTIV LAVENDER 3X50G",
+      "description": "Bref PA 3x50",
+      "price": "69.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130537583"
     },
     {
-      "title": "TESCO FINEST PISTÁCIE V MLÉČ. ČOK. KADA. 100 g",
-      "description": "vybrané Tesco Finest Suché plody",
+      "title": "JAR CITRON 900ml",
+      "description": "Jar HDW 900",
+      "price": "69.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020019786"
+    },
+    {
+      "title": "JAR ALOE&PINK 900 ml",
+      "description": "Jar HDW 900",
+      "price": "69.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020254895"
+    },
+    {
+      "title": "MR.PROPER TEKUTÝ ČISTIČ POVRCHŮ LETNÍ CITRON 1 L",
+      "description": "Mr proper",
+      "price": "59.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105002241"
+    },
+    {
+      "title": "Lenor Aviváž Spring Awakening 59 PD 1.239 L",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105375780"
+    },
+    {
+      "title": "Lenor PT aviváž Gold Orchid & Van. 47PD 987 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378216"
+    },
+    {
+      "title": "Lenor PT aviváž Lotus Flower & Figs 47PD 987 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378215"
+    },
+    {
+      "title": "LENOR HYPOALERG. AVIVÁŽ SENSITIVE 49 PRANÍ 1239 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105375526"
+    },
+    {
+      "title": "Lenor PT aviváž Floral Bouquet 47 PD 987 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105377621"
+    },
+    {
+      "title": "Lenor PT aviváž Cherry Blossom & Sage 47PD 987 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378214"
+    },
+    {
+      "title": "LENOR SENSITIVE PRÁDLO. PERLIČKY COT. FRESH 195 g",
+      "description": "Lenor mid perlicky 195g",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105441818"
+    },
+    {
+      "title": "LENOR PERLIČ. DO PRÁD. GOLD ORCH. & VANILLA 195 g",
+      "description": "Lenor mid perlicky 195g",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105437429"
+    },
+    {
+      "title": "LENOR SPRING AWAKENING PERLI. DO PRÁDLA 195 g",
+      "description": "Lenor mid perlicky 195g",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111273534"
+    },
+    {
+      "title": "LENOR UNSTOPPAB. PERLIČ. DO PRÁD. FRESH 195 g",
+      "description": "Lenor mid perlicky 195g",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105437427"
+    },
+    {
+      "title": "VR TENTO ALOE 10 x 10 ks",
+      "description": "Tento kapesnicek A",
+      "price": "29.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120052147"
+    },
+    {
+      "title": "VR TENTO NATURAL 3vrstvy 10x10",
+      "description": "Tento kapesnicek A",
+      "price": "29.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120178091"
+    },
+    {
+      "title": "OS AP SPRAY WHITE WATER 150 ml..",
+      "description": "Old Spice Deodorant",
       "price": "79.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101052462"
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100080908"
     },
     {
-      "title": "TF MÁSL. SUŠENKY S KOU. HOŘ.MLÉČ. A BÍL.ČOK. 200 g",
-      "description": "Tesco Finest Sušenky",
-      "price": "65.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100593346"
+      "title": "KIDDYLICIOUS ZELENINOVÉ TYČINKY 12 g",
+      "description": "Kiddylicious snacky",
+      "price": "24.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020339425"
     },
     {
-      "title": "TESCO FINEST TOR.CHIPS PŘÍCH. CHIL. SAL. 150 g",
-      "description": "Tesco Finest Tortilly",
-      "price": "53.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100957376"
+      "title": "SUNAR MLÉČ. KAŠE KRUPI. DOB. NOC PŘ. MEDOV. 210 g",
+      "description": "Sunar kaše",
+      "price": "69.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008892"
     },
     {
-      "title": "TF ZMRZLINA SLANÝ KARAMEL 500 ml",
-      "description": "Tesco finest Zmrzlina",
-      "price": "74.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100623686"
+      "title": "HELLO KAPSIČKA S JABL. A MALINAMI XXL 200 g",
+      "description": "Hello XXL",
+      "price": "11.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291810"
     },
     {
-      "title": "TF Relish s okur kou a hořčicí 19 0 g",
-      "description": "Tesco Finest",
-      "price": "63.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005101025258"
+      "title": "HELLO KAPSIČKA S JABL. A JAHODAMI XXL 200 g",
+      "description": "Hello XXL",
+      "price": "11.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020291807"
     },
     {
-      "title": "TESCO FINEST RWANDA PRAŽ. KÁ. ZRNKOVÁ 227 g",
-      "description": "TF káva ZRNO",
-      "price": "99.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100985260"
+      "title": "PROPESKO KOUSKY PRO PSY TELECÍ KUŘE 1240 g",
+      "description": "Propesko Konzervy pro psy 1240g",
+      "price": "44.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020353735"
     },
     {
-      "title": "TF COLOMBIA KÁVA ZRNO 227 g",
-      "description": "TF káva ZRNO",
-      "price": "99.9",
-      "page": 6,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100771857"
+      "title": "ONE KAPS INDOOR TUNAK 4x85g",
+      "description": "Purina One Kapsičky pro kočky",
+      "price": "49.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020286949"
+    },
+    {
+      "title": "INDULONA KRÉM NA RUCE ORIGINAL 75 ml",
+      "description": "Indulona Krém na ruce",
+      "price": "49.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105004165"
+    },
+    {
+      "title": "FA SG MEN DOUBLE SPORT 400ml ...",
+      "description": "Fa Sprchový gel",
+      "price": "59.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174728"
+    },
+    {
+      "title": "SUNAR KAŠICKA BAN JAHO 120 g",
+      "description": "Sunar Kašička kapsička",
+      "price": "24.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130871965"
+    },
+    {
+      "title": "ARIEL FD PRACÍ PRÁŠEK ALP.COL. 40 PRANÍ 2200 g",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105311619"
+    },
+    {
+      "title": "ARIEL FD PRACÍ PRÁŠEK ALP. FRE. 40 PRANÍ 2200 g",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105311624"
+    },
+    {
+      "title": "ARIEL TEK. PRACÍ PROST. MOUN.SPR. 40 PRANÍ 1800 ml",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
+    },
+    {
+      "title": "ARIEL TEKUTÝ PR. PROSTŘEDEK COLOR 40 PRANÍ 1800 ml",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
+    },
+    {
+      "title": "ARIEL KAPSLE PR. S VŮNÍ LENOR FA 637 g 26 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105299010"
+    },
+    {
+      "title": "ARIEL KAPSLE PR. S VŮNÍ LENOR FA 540,8 g 26 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105298984"
+    },
+    {
+      "title": "ARIEL KAPSLE PR. COL.CLE.AND FRE. 546 g 30 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
+    },
+    {
+      "title": "ARIEL ALL IN 1 KAPSLE NA PRANÍ MS 537 g 30 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
+    },
+    {
+      "title": "ARIEL PRACÍ PRÁ. ULTRA OXI EFFECT 35 PRANÍ 1925 g",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111275210"
+    },
+    {
+      "title": "ARIEL LENOR TEK. PRACÍ PROSTŘ. GO 35 PRANÍ 1575 ml",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274984"
+    },
+    {
+      "title": "ARIEL LENOR PRA. PROS. SPR. AWAK. 1575 ml 35 PRANÍ",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274989"
+    },
+    {
+      "title": "ARIEL LENOR KAPSLE NA PRANÍ GO 634,4 g 26 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274978"
+    },
+    {
+      "title": "ARIEL ULTRA POW. GEL. KAP. UNIVE. 653,4 g 18 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128008059"
+    },
+    {
+      "title": "ARIEL UP GELOVÉ KAP. COL. 18 PR. 653,4 g 18 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128008060"
+    },
+    {
+      "title": "SUNKA OD KOSTI NEJ.J.S.100G",
+      "description": "Šunka od kosti výběrová",
+      "price": "0",
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120059353"
     },
     {
       "title": "TS KURECI PRSNI RIZKY B.K.K.",
@@ -1236,507 +1614,122 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012124270"
     },
     {
-      "title": "TESCO ČERSTVÁ VEJCE Z PODESTÝ. M 30 ks",
-      "description": "Tesco Vejce",
+      "title": "TS KAKICHURMA ks",
+      "description": "Tesco Kaki",
       "price": "0",
       "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009145"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013131697"
     },
     {
-      "title": "NESCAFÉ DOLCE GUSTO FLAT WHITE 187g",
-      "description": "NDG",
-      "price": "119.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020226073"
-    },
-    {
-      "title": "NDG LATTE MACCHIATO 183,2 g",
-      "description": "NDG",
-      "price": "119.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018378202"
-    },
-    {
-      "title": "KOFOLA PET 2 L",
-      "description": "Kofola",
-      "price": "29.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001009255932"
-    },
-    {
-      "title": "BOHEMIA CHIPS SOLENÉ 130 g",
-      "description": "Bohemia Chipsy",
-      "price": "39.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009769"
-    },
-    {
-      "title": "STAROPRAMEN 12 0.5 l, plech",
-      "description": "Staropramen 12",
-      "price": "16.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018409739"
-    },
-    {
-      "title": "BOŽKOV TRADIČNÍ 33% 0,5 L",
-      "description": "Božkov Tradiční",
-      "price": "109.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111270165"
-    },
-    {
-      "title": "GERVAIS ORIGINAL 150 g",
-      "description": "Gervais",
-      "price": "36.9",
-      "page": 2,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111261926"
-    },
-    {
-      "title": "TS MANDARINKY 1 KG SÍŤ",
-      "description": "Tesco Mandarinky",
+      "title": "MANKA ŘEPKOVÝ OL EJ 1l",
+      "description": "Manka Řepkový olej",
       "price": "0",
       "page": 2,
-      "product_url": null
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019260216"
     },
     {
-      "title": "FELIX DUO MASO VYBER 12x85g",
-      "description": "Felix kapsičky 12 pack",
-      "price": "109.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020313926"
+      "title": "MADETA JIHOCESKÉ MÁSLO 250 g",
+      "description": "Madeta Jihočeské máslo",
+      "price": "44.9",
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018209377"
     },
     {
-      "title": "RECKÝ JOGURT 0% BÍLÝ 140 g",
-      "description": "Milko Řecký jogurt 0% tuku",
-      "price": "14.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120871289"
-    },
-    {
-      "title": "RECKÝ JOGURT 0% JAHODA 140 g",
-      "description": "Milko Řecký jogurt 0% tuku",
-      "price": "14.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120871295"
-    },
-    {
-      "title": "RECKÝ JOGURT 0% COKOLÁDA 140 g",
-      "description": "Milko Řecký jogurt 0% tuku",
-      "price": "14.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130348946"
-    },
-    {
-      "title": "RECKÝ JOGURT 0% BORUVKA 140 g",
-      "description": "Milko Řecký jogurt 0% tuku",
-      "price": "14.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130348917"
-    },
-    {
-      "title": "COCA-COLA 2l",
-      "description": "Coca-Cola",
-      "price": "36.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000001507"
-    },
-    {
-      "title": "PEPSI 2.25l",
-      "description": "Pepsi",
-      "price": "29.9",
-      "page": 5,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130296010"
-    },
-    {
-      "title": "PALMOLIVE ORCHIDEJ TRIO DÁRKOVÝ SET",
-      "description": "Palmolive vánoční balíček",
-      "price": "189.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111269187"
-    },
-    {
-      "title": "PALMOLIVE MEN DÁRKOVÁ TAŠKA",
-      "description": "Palmolive vánoční balíček",
-      "price": "159.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111269144"
-    },
-    {
-      "title": "L'ORÉAL PARIS ELSEVE HYALURON DÁRKOVÉ BALENÍ",
-      "description": "Loreal vánoční balíček",
-      "price": "219.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126002012"
-    },
-    {
-      "title": "AXE DARK TEMPTA. WRAPPED N READY DÁRKOVÉ BALENÍ",
-      "description": "Unilever vánoční balíček",
-      "price": "189.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126001508"
-    },
-    {
-      "title": "REXONA FOCUS FUSION DUO DÁRKOVÉ BALENÍ",
-      "description": "Unilever vánoční balíček",
-      "price": "169.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126001501"
-    },
-    {
-      "title": "OLD SPICE ROCKSTAR DÁRKOVÉ BALENÍ",
-      "description": "Procter & Gamble vánoční balíček",
-      "price": "379.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126002271"
-    },
-    {
-      "title": "GILLETTE MACH3 + OLD SPICE WHITEWATER DB",
-      "description": "Procter & Gamble vánoční balíček",
-      "price": "269.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124001802"
-    },
-    {
-      "title": "NIVEA TIME TO CARE DÁRKOVÉ BALENÍ",
-      "description": "Nivea vánoční balíček",
-      "price": "219.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126001913"
-    },
-    {
-      "title": "STR8 RED CODE AFTER SHAVE+DEO. +SPRCHOVÝ GEL DB",
-      "description": "Sarantis vánoční balíček",
-      "price": "259.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001126001784"
-    },
-    {
-      "title": "INDULONA ORIGINAL 4PACK DÁRKOVÉ BALENÍ",
-      "description": "Sarantis vánoční balíček",
-      "price": "309.9",
-      "page": 13,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001124001763"
-    },
-    {
-      "title": "OLD SPICE BEARGLOVE DÁRKOVÉ BALENÍ",
-      "description": "Old Spice Bearglove Dárková sada pro muže",
-      "price": "379.9",
-      "page": 13,
-      "product_url": null
-    },
-    {
-      "title": "GILLETTE GELOVÝ ANTIP. CW + GEL HOLENÍ COOL. DB",
-      "description": "Gillette Dárková sada pro muže",
-      "price": "279.9",
-      "page": 13,
-      "product_url": null
-    },
-    {
-      "title": "HAB.SKLEPY RULANDSKE SEDE 0.75l",
-      "description": "Habánské sklepy",
-      "price": "79.9",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020289701"
-    },
-    {
-      "title": "TF PR ROSE 0,75L",
-      "description": "Tesco Finest Prosecco Rosé",
-      "price": "0",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100543121"
-    },
-    {
-      "title": "KRÁLOVSKÝ SEKT ICE 0,75l",
-      "description": "Královský Sekt Ice",
-      "price": "0",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020334108"
-    },
-    {
-      "title": "TS BELLA CUCINA DEMI SEC FRIZZANTE 0,75 l",
-      "description": "Bella Cucina",
-      "price": "49.9",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100696077"
-    },
-    {
-      "title": "TF SOUTH AFRICAN MALBEC 0.75 l",
-      "description": "Tesco Finest Malbec",
-      "price": "119.9",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100615888"
-    },
-    {
-      "title": "CINZANO BIANCO 0.75l",
-      "description": "Cinzano",
-      "price": "0",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018138783"
-    },
-    {
-      "title": "TARAP RESERVA GIFT BOX 0.75l",
-      "description": "Tarapacá Reserva Dárkové balení",
-      "price": "169.9",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020060644"
-    },
-    {
-      "title": "KAZ.REZ.MERLOT 0.75l",
-      "description": "Kazayak",
-      "price": "69.9",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130494904"
-    },
-    {
-      "title": "VINIUM EXCLUSIVE CHARDONNAY 0.75l",
-      "description": "Vinium",
-      "price": "0",
-      "page": 7,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130329134"
-    },
-    {
-      "title": "MILKA TENDER WINTER 90 g",
-      "description": "Milka Tender winter",
-      "price": "39.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268728"
-    },
-    {
-      "title": "PŘEDMĚŘICKÁ MOUKA POLOHRUBÁ 1kg",
-      "description": "Předměřická Mouka",
-      "price": "0",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019423314"
-    },
-    {
-      "title": "CUKR TŘTINOVÝ KRYSTAL 500g",
-      "description": "Cassonade Třtinový cukr krystal",
+      "title": "MANDARINKY kg",
+      "description": "Mandarinky",
       "price": "24.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020144249"
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013564945"
     },
     {
-      "title": "TEEKANNE MAGIC M OMENTS 50g",
-      "description": "TEEKANNE ALL",
-      "price": "32.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001013874136"
-    },
-    {
-      "title": "TEEKANNE WINTER TIME 50g",
-      "description": "TEEKANNE ALL",
-      "price": "32.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011843820"
-    },
-    {
-      "title": "BONAVITA MUS.MED & ORECHY 750g",
-      "description": "Bonavita Müsli",
-      "price": "69.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018297626"
-    },
-    {
-      "title": "NUTELLA 600g",
-      "description": "Nutella",
-      "price": "139.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130574021"
-    },
-    {
-      "title": "TS CUKR KRYSTAL 1Kg",
-      "description": "Tesco Cukr krystal",
-      "price": "14.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120713881"
-    },
-    {
-      "title": "METAXA 12 40% 0.7l",
-      "description": "Metaxa 12 Star",
-      "price": "699",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014772110"
-    },
-    {
-      "title": "KRUŠOVICE 10 0,5 l, plech",
-      "description": "Krušovice 10",
+      "title": "BIRELL 0.5l SKLO",
+      "description": "Birell",
       "price": "13.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020165963"
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000112333"
     },
     {
-      "title": "KRUŠOVICE HOŘKÉ NEALKO 0,5 l, plech",
-      "description": "Krušovice Hořké Nealko",
-      "price": "14.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020315735"
-    },
-    {
-      "title": "RADEGAST SV.LEZ. RYZE HORKÝ0,5LPL",
-      "description": "Radegast Ryze Hořký",
+      "title": "JAMESON 40% 0,7l",
+      "description": "Jameson Irish Whiskey",
       "price": "0",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000112302"
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005117173"
     },
     {
-      "title": "FRISCO COCKTAILS MIMOSA 330 ml",
-      "description": "Frisco*",
-      "price": "19.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111276072"
+      "title": "NESCAFE CLASSIC 200g",
+      "description": "NESCAFÉ CLASSIC+CREMA INST 200G",
+      "price": "139.9",
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000117161"
     },
     {
-      "title": "MONSTER ULTRA 0,5l",
-      "description": "Monster",
-      "price": "32.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020000103"
+      "title": "NESCAFE CLASSIC CREMA 200g",
+      "description": "NESCAFÉ CLASSIC+CREMA INST 200G",
+      "price": "139.9",
+      "page": 2,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120091820"
     },
     {
-      "title": "GEMERKA IMUNITA MIN. VODA PŘÍCH. ECHI. M&Š 0,75 L",
-      "description": "Gemerka +",
-      "price": "24.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105539065"
+      "title": "TF FUET 170 g",
+      "description": "Tesco Finest Fuet",
+      "price": "54.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130623119"
     },
     {
-      "title": "STRÁŽNICKÉ BRAM. PRÍCHUT CESNEK 60 g",
-      "description": "Strážnické brambůrky",
-      "price": "12.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120554331"
+      "title": "TF SMES UZENYCH ORECHU 150G",
+      "description": "vybrané Tesco Finest Suché plody",
+      "price": "79.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100397166"
     },
     {
-      "title": "BERSI SYROVE KOU LE 120g",
-      "description": "Bersi Snack Sýrové koule",
-      "price": "32.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019038020"
+      "title": "TF WEST COUNTRY FARMHOUSE CHEDDAR 200 g",
+      "description": "Tesco Finest West County Cheddar",
+      "price": "78.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020153529"
     },
     {
-      "title": "CORNY BIG BANANO VA 50G",
-      "description": "Corny Big Tyčinka",
-      "price": "15.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011703926"
-    },
-    {
-      "title": "CORNY BIG V ČOKOLÁDĚ 50g",
-      "description": "Corny Big Tyčinka",
-      "price": "15.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001006277432"
-    },
-    {
-      "title": "BARAO DE VILAR TAWNY PORT 19,5% 50 cl",
-      "description": "Barao de vilar tawny",
-      "price": "219.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128009208"
-    },
-    {
-      "title": "SVAŘÁK Z MUTĚNIC BAG IN BOX 3 L",
-      "description": "Svařák z Mutěnic Dárkové balení",
-      "price": "149.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009509"
-    },
-    {
-      "title": "TS  VEPROVA PLEC BK 1K SMALL",
-      "description": "Tesco Vepřová plec bez kosti",
-      "price": "49.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130614211"
-    },
-    {
-      "title": "TS VEPŘOVÁ PEČENĚ BEZ KOSTI BK 1K SM.VAC",
-      "description": "Tesco Vepřová pečeně bez kosti",
-      "price": "69.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130821622"
-    },
-    {
-      "title": "OKURKA HADOVKA ks",
-      "description": "Okurka hadovka",
-      "price": "0",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014829975"
-    },
-    {
-      "title": "TS POMELO ks",
-      "description": "Tesco Pomelo",
-      "price": "0",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012891561"
-    },
-    {
-      "title": "POMELO ČERVENÉ ks",
-      "description": "Tesco Pomelo červené",
-      "price": "29.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130436220"
-    },
-    {
-      "title": "CHERRY RAJČATA 500 g",
-      "description": "Rajčata cherry",
-      "price": "0",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020269393"
-    },
-    {
-      "title": "SUNOL/GOLD PLUS 1l",
-      "description": "Sunol Slunečnicový olej",
-      "price": "0",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019141393"
-    },
-    {
-      "title": "TS MÁSLO 250 g",
-      "description": "Tesco Máslo",
-      "price": "0",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015351291"
-    },
-    {
-      "title": "BOZKOV VAJECNY LIKER 15% 0,5l",
-      "description": "Božkov Vaječný likér",
-      "price": "99.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012270700"
-    },
-    {
-      "title": "BOŽKOV VAJ. LIKE LÍSKOVÝ ORÍŠEK 15 % 0,5 l",
-      "description": "Božkov Vaječný likér",
+      "title": "TESCO FINES.DEZ. TIRAMISU AMARET. & KÁVA 400 g",
+      "description": "Tesco Finest Tiramisu",
       "price": "109.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120089530"
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105008187"
     },
     {
-      "title": "VP KOZEL 10 SKLO 0,5 l",
-      "description": "Velkopopovický Kozel 10",
-      "price": "12.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000112388"
+      "title": "TF PRIMITIVO 0,75 l",
+      "description": "Tesco Finest Primitivo",
+      "price": "109.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100759660"
     },
     {
-      "title": "FINEST PROSECCO D.O.C. 0.75L",
-      "description": "Tesco Finest Prosecco brut D.O.C.",
-      "price": "149.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100267973"
+      "title": "TESCO FINEST MÁSLOVÉ SUŠENKY 165 g",
+      "description": "Tesco Finest Sušenky",
+      "price": "72.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100241861"
     },
     {
-      "title": "OLZ VANOCKA 500g",
-      "description": "OLZ Vánočka",
-      "price": "49.9",
-      "page": 1,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130852251"
+      "title": "TF BRAZILSKÁ KÁVA MLETÁ 227 g",
+      "description": "TF káva MLETÁ",
+      "price": "99.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100771860"
     },
     {
-      "title": "SPRINGFORCE TOA. PAPÍR 2 VRSTVY 8 ROLÍ 138 m",
-      "description": "Springforce Toaletní papír",
-      "price": "39.9",
-      "page": 1,
+      "title": "TF COLOMBIA KÁVA MLETÁ 227 g",
+      "description": "TF káva MLETÁ",
+      "price": "99.9",
+      "page": 10,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005100771852"
+    },
+    {
+      "title": "TF VÁNOČNÍCH SALONEK V HOŘKÉ ČOKOL. MIX 250 g",
+      "description": "Tesco Finest Salonky v hořké čokoládě mix",
+      "price": "169.9",
+      "page": 10,
       "product_url": null
     }
   ]
