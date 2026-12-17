@@ -6,7 +6,7 @@
     "total_pages": 16,
     "valid_from": "2026-12-16T07:00:00.000Z",
     "valid_to": "2026-12-24T22:59:59.000Z",
-    "scraped_at": "2026-12-16T20:32:47.068033+00:00",
+    "scraped_at": "2026-12-17T03:50:08.536728+00:00",
     "error": null
   },
   "products": [
@@ -914,18 +914,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105009530"
     },
     {
-      "title": "ACTIMEL PRÍCHUT JAHODA 8x100 g",
-      "description": "Actimel",
-      "price": "79.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015445167"
-    },
-    {
       "title": "ACTIMEL PRÍCHUT LESNÍ OVOCE 8x100 g",
       "description": "Actimel",
       "price": "79.9",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001019623776"
+    },
+    {
+      "title": "ACTIMEL PRÍCHUT JAHODA 8x100 g",
+      "description": "Actimel",
+      "price": "79.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015445167"
     },
     {
       "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO 500 g",
@@ -935,18 +935,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001007174631"
     },
     {
-      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO JAHODA 450 g",
-      "description": "Valašské Kefírové mléko nízkotučné",
-      "price": "19.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011989344"
-    },
-    {
       "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO MERUŇKA 450 g",
       "description": "Valašské Kefírové mléko nízkotučné",
       "price": "19.9",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011989399"
+    },
+    {
+      "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO JAHODA 450 g",
+      "description": "Valašské Kefírové mléko nízkotučné",
+      "price": "19.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001011989344"
     },
     {
       "title": "NÍZKOTUČNÉ KEFÍROVÉ MLÉKO VIŠEŇ 450 g",
@@ -963,18 +963,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018724559"
     },
     {
-      "title": "KUNÍN POHÁR PŘÍCH. ČOKOLÁDA 150 g",
-      "description": "Kunín Smetanový pohár",
-      "price": "13.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020329645"
-    },
-    {
       "title": "KUNÍN POHÁR PŘÍCH. BORŮVKA 150 g",
       "description": "Kunín Smetanový pohár",
       "price": "13.9",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020314490"
+    },
+    {
+      "title": "KUNÍN POHÁR PŘÍCH. ČOKOLÁDA 150 g",
+      "description": "Kunín Smetanový pohár",
+      "price": "13.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020329645"
     },
     {
       "title": "MULLER RISO JAHODA 200 g",
@@ -1033,13 +1033,6 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012538251"
     },
     {
-      "title": "SEDLČ. HERMELÍN FIGURA 100 g",
-      "description": "Sedlčanský Hermelín",
-      "price": "29.9",
-      "page": 14,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015853030"
-    },
-    {
       "title": "SEDLČ. HERMELÍN ORIGINÁL 100 g",
       "description": "Sedlčanský Hermelín",
       "price": "28.9",
@@ -1052,6 +1045,13 @@
       "price": "29.9",
       "page": 14,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001005236676"
+    },
+    {
+      "title": "SEDLČ. HERMELÍN FIGURA 100 g",
+      "description": "Sedlčanský Hermelín",
+      "price": "29.9",
+      "page": 14,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001015853030"
     },
     {
       "title": "LIPÁNEK PLÁTKY 100 g",
@@ -1180,13 +1180,6 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130435872"
     },
     {
-      "title": "TS POMELO ks",
-      "description": "Tesco Pomelo",
-      "price": "0",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012891561"
-    },
-    {
       "title": "POMELO ČERVENÉ ks",
       "description": "Tesco Pomelo červené",
       "price": "29.9",
@@ -1194,11 +1187,11 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001130436220"
     },
     {
-      "title": "TS CHLEB TOUSTOV SVETLY 500g",
-      "description": "TS chléb toustový světlý",
-      "price": "23.9",
+      "title": "TS POMELO ks",
+      "description": "Tesco Pomelo",
+      "price": "0",
       "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596897"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001012891561"
     },
     {
       "title": "TS CHLEB TOUSTOVY TMAVY VICEZRNNY 500g",
@@ -1206,6 +1199,13 @@
       "price": "23.9",
       "page": 3,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596908"
+    },
+    {
+      "title": "TS CHLEB TOUSTOV SVETLY 500g",
+      "description": "TS chléb toustový světlý",
+      "price": "23.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001120596897"
     },
     {
       "title": "ODKOLEK SLOVANS. SE. CHLÉB VÍCEZ. KRÁJENÝ 400 g",
@@ -1257,18 +1257,18 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111268405"
     },
     {
-      "title": "TORTILLY PŠENIČNÉ 240 g",
-      "description": "Tortillové placky",
-      "price": "27.9",
-      "page": 3,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020322173"
-    },
-    {
       "title": "TORTILLY CELOZRNNÉ 240 g",
       "description": "Tortillové placky",
       "price": "29.9",
       "page": 3,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020322172"
+    },
+    {
+      "title": "TORTILLY PŠENIČNÉ 240 g",
+      "description": "Tortillové placky",
+      "price": "27.9",
+      "page": 3,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020322173"
     },
     {
       "title": "ANANAS ks",
@@ -1355,13 +1355,6 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105375780"
     },
     {
-      "title": "Lenor PT aviváž Gold Orchid & Van. 47PD 987 ml",
-      "description": "Lenor mid duopack",
-      "price": "99.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378216"
-    },
-    {
       "title": "Lenor PT aviváž Lotus Flower & Figs 47PD 987 ml",
       "description": "Lenor mid duopack",
       "price": "99.9",
@@ -1369,18 +1362,25 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378215"
     },
     {
-      "title": "LENOR HYPOALERG. AVIVÁŽ SENSITIVE 49 PRANÍ 1239 ml",
-      "description": "Lenor mid duopack",
-      "price": "99.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105375526"
-    },
-    {
       "title": "Lenor PT aviváž Floral Bouquet 47 PD 987 ml",
       "description": "Lenor mid duopack",
       "price": "99.9",
       "page": 9,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105377621"
+    },
+    {
+      "title": "Lenor PT aviváž Gold Orchid & Van. 47PD 987 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105378216"
+    },
+    {
+      "title": "LENOR HYPOALERG. AVIVÁŽ SENSITIVE 49 PRANÍ 1239 ml",
+      "description": "Lenor mid duopack",
+      "price": "99.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105375526"
     },
     {
       "title": "Lenor PT aviváž Cherry Blossom & Sage 47PD 987 ml",
@@ -1509,21 +1509,7 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105311619"
     },
     {
-      "title": "ARIEL FD PRACÍ PRÁŠEK ALP. FRE. 40 PRANÍ 2200 g",
-      "description": "Ariel 40",
-      "price": "269.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105311624"
-    },
-    {
       "title": "ARIEL TEK. PRACÍ PROST. MOUN.SPR. 40 PRANÍ 1800 ml",
-      "description": "Ariel 40",
-      "price": "269.9",
-      "page": 9,
-      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
-    },
-    {
-      "title": "ARIEL TEKUTÝ PR. PROSTŘEDEK COLOR 40 PRANÍ 1800 ml",
       "description": "Ariel 40",
       "price": "269.9",
       "page": 9,
@@ -1535,13 +1521,6 @@
       "price": "269.9",
       "page": 9,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105299010"
-    },
-    {
-      "title": "ARIEL KAPSLE PR. S VŮNÍ LENOR FA 540,8 g 26 ks",
-      "description": "Ariel 40",
-      "price": "269.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105298984"
     },
     {
       "title": "ARIEL KAPSLE PR. COL.CLE.AND FRE. 546 g 30 ks",
@@ -1558,13 +1537,6 @@
       "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
     },
     {
-      "title": "ARIEL PRACÍ PRÁ. ULTRA OXI EFFECT 35 PRANÍ 1925 g",
-      "description": "Ariel 40",
-      "price": "269.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111275210"
-    },
-    {
       "title": "ARIEL LENOR TEK. PRACÍ PROSTŘ. GO 35 PRANÍ 1575 ml",
       "description": "Ariel 40",
       "price": "269.9",
@@ -1579,13 +1551,6 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274989"
     },
     {
-      "title": "ARIEL LENOR KAPSLE NA PRANÍ GO 634,4 g 26 ks",
-      "description": "Ariel 40",
-      "price": "269.9",
-      "page": 9,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274978"
-    },
-    {
       "title": "ARIEL ULTRA POW. GEL. KAP. UNIVE. 653,4 g 18 ks",
       "description": "Ariel 40",
       "price": "269.9",
@@ -1598,6 +1563,41 @@
       "price": "269.9",
       "page": 9,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128008060"
+    },
+    {
+      "title": "ARIEL FD PRACÍ PRÁŠEK ALP. FRE. 40 PRANÍ 2200 g",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105311624"
+    },
+    {
+      "title": "ARIEL TEKUTÝ PR. PROSTŘEDEK COLOR 40 PRANÍ 1800 ml",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://www.itesco.cz/akcni-nabidky/akcni-nabidky-produkty/produkt/174795"
+    },
+    {
+      "title": "ARIEL KAPSLE PR. S VŮNÍ LENOR FA 540,8 g 26 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005105298984"
+    },
+    {
+      "title": "ARIEL PRACÍ PRÁ. ULTRA OXI EFFECT 35 PRANÍ 1925 g",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111275210"
+    },
+    {
+      "title": "ARIEL LENOR KAPSLE NA PRANÍ GO 634,4 g 26 ks",
+      "description": "Ariel 40",
+      "price": "269.9",
+      "page": 9,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274978"
     },
     {
       "title": "SUNKA OD KOSTI NEJ.J.S.100G",
