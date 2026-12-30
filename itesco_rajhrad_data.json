@@ -6,7 +6,7 @@
     "total_pages": 20,
     "valid_from": "2026-12-27T07:00:00.000Z",
     "valid_to": "2026-12-31T22:59:59.000Z",
-    "scraped_at": "2026-12-30T04:01:38.207455+00:00",
+    "scraped_at": "2026-12-30T13:20:56.893609+00:00",
     "error": null
   },
   "products": [
@@ -578,27 +578,6 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018512293"
     },
     {
-      "title": "LIPANEK MAXI VANILKOVÝ 130 g",
-      "description": "Lipánek Maxi",
-      "price": "16.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014444116"
-    },
-    {
-      "title": "LIPANEK MAXI KAKAOVÝ 130 g",
-      "description": "Lipánek Maxi",
-      "price": "16.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020156862"
-    },
-    {
-      "title": "LIPANEK MAXI DUO KAKAOVO-VANIL. 130 g",
-      "description": "Lipánek Maxi",
-      "price": "16.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018012663"
-    },
-    {
       "title": "LIPÁNEK TVAROHOVÝ 130 g",
       "description": "Lipánek Tvarohový",
       "price": "16.9",
@@ -627,6 +606,27 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020021536"
     },
     {
+      "title": "LIPANEK MAXI VANILKOVÝ 130 g",
+      "description": "Lipánek Maxi",
+      "price": "16.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001014444116"
+    },
+    {
+      "title": "LIPANEK MAXI KAKAOVÝ 130 g",
+      "description": "Lipánek Maxi",
+      "price": "16.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020156862"
+    },
+    {
+      "title": "LIPANEK MAXI DUO KAKAOVO-VANIL. 130 g",
+      "description": "Lipánek Maxi",
+      "price": "16.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001018012663"
+    },
+    {
       "title": "LIPANEK MAXI JAHODOVÝ 130 g",
       "description": "Lipánek Maxi",
       "price": "16.9",
@@ -653,6 +653,13 @@
       "price": "16.9",
       "page": 4,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005111274578"
+    },
+    {
+      "title": "OLMA KLASIK BÍLÝ JOGURT 400 g",
+      "description": "Olma Klasik Jogurt bílý",
+      "price": "21.9",
+      "page": 4,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000348534"
     },
     {
       "title": "GRAND DESSERT DOUBLE NUT 190 g",
@@ -744,13 +751,6 @@
       "price": "19.9",
       "page": 4,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001128007140"
-    },
-    {
-      "title": "OLMA KLASIK BÍLÝ JOGURT 400 g",
-      "description": "Olma Klasik Jogurt bílý",
-      "price": "21.9",
-      "page": 4,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000348534"
     },
     {
       "title": "MILKO HP JOGURT S PŘÍCH. JAHODY 0% TUKU 150 g",
@@ -1992,32 +1992,11 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2005114983510"
     },
     {
-      "title": "JUPÍ SIRUP RAKYTNÍK IMUNITA 0,7 l",
-      "description": "Jupí SLV",
+      "title": "JUPI KOKTEJL MOJITO 0,7l",
+      "description": "Jupí koktejl",
       "price": "39.9",
       "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020332498"
-    },
-    {
-      "title": "JUPÍ SUPEROVOCNÝ SIRUP IMUNITA MALINA 0.7 L",
-      "description": "Jupí SLV",
-      "price": "39.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020332596"
-    },
-    {
-      "title": "JUPÍ ČERNÝ ČAJ S BROSKVÍ 0,7 l",
-      "description": "Jupí SLV",
-      "price": "39.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020297748"
-    },
-    {
-      "title": "JUPÍ SIRUP SLV ZAHRADNÍ 0,7l",
-      "description": "Jupí SLV",
-      "price": "39.9",
-      "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020207195"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020125449"
     },
     {
       "title": "JUPÍ SIRUP BEZOVÝ KVĚT 0,7l",
@@ -2027,11 +2006,25 @@
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020207196"
     },
     {
-      "title": "JUPI KOKTEJL MOJITO 0,7l",
-      "description": "Jupí koktejl",
+      "title": "JUPÍ SIRUP SLV ZAHRADNÍ 0,7l",
+      "description": "Jupí SLV",
       "price": "39.9",
       "page": 15,
-      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020125449"
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020207195"
+    },
+    {
+      "title": "JUPÍ ČERNÝ ČAJ S BROSKVÍ 0,7 l",
+      "description": "Jupí SLV",
+      "price": "39.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020297748"
+    },
+    {
+      "title": "JUPÍ SUPEROVOCNÝ SIRUP IMUNITA MALINA 0.7 L",
+      "description": "Jupí SLV",
+      "price": "39.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020332596"
     },
     {
       "title": "JUPÍ SIRUP SLV POMERANČ 0,7l",
@@ -2039,6 +2032,13 @@
       "price": "39.9",
       "page": 15,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020207200"
+    },
+    {
+      "title": "JUPÍ SIRUP RAKYTNÍK IMUNITA 0,7 l",
+      "description": "Jupí SLV",
+      "price": "39.9",
+      "page": 15,
+      "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001020332498"
     },
     {
       "title": "BOHEMIA VROUBKY MOŘSKÁ SŮL 120 g",
@@ -3709,7 +3709,7 @@
     {
       "title": "BEEFEATER 40% 0, 7l",
       "description": "Beefeater gin",
-      "price": "379.9",
+      "price": "369.9",
       "page": 9,
       "product_url": "https://nakup.itesco.cz/groceries/cs-CZ/products/2001000087181"
     },
